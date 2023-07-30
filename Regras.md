@@ -96,7 +96,7 @@ Temos muitos jogadores menores de idade em nossa comunidade e, embora a maioria 
 * Você deve respeitar todos os usuários do Discord oficial do servidor o tempo todo.
 Nosso objetivo é manter a comunidade em um local agradável e, para que possamos fazê-lo, algumas regras básicas precisam ser implementadas.
 
-* **Isso inclui:**
+* **Isso inclui**
   * Desrespeitar os membros da comunidade.
   * Desrespeitar os administradores.
   * Comunicar com os outros com a única intenção de insultá-los/perturbá-los.
@@ -111,7 +111,7 @@ Nosso objetivo é manter a comunidade em um local agradável e, para que possamo
 * Todos são livres de produzir conteúdo para o servidor que bem entender, mas não o podem divulgar diretamente em nosso discord sem autorização prévia de um administrador.
 * Os itens abaixo estão incluídos também para o Mass DM dos membros da nossa comunidade, ou seja, se alguém enviar o discord ou link de outro servidor no privado de vários membros da nossa comunidade estará quebrando a regra.
 
-* **Isso inclui:**
+* **Isso inclui**
   * Discords de outros servidores.
   * Discords de facções ou empresas de outros servidores.
   * Links que ligam diretamente a outro servidor principalmente da mesma temática.
@@ -166,7 +166,7 @@ Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou po
 * Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
 Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser respeitada imediatamente, e criticada posteriormente se for o caso em seu discord ou discord público do servidor.
 
-* **Se encontram nas prerrogativas do administrador:**
+* **Se encontram nas prerrogativas do administrador**
   * Spectar jogadores com a finalidade de coibir quebras de regras, excessos e outros assuntos relacionados a qualidade de roleplay gerado.
   * Punir jogadores conforme o "Manual de Conduta Administrativa", se e quando necessário, observando entre outros fatores o histórico do jogador, o dano causado, e a ausência ou presença de necessidade de orientação via /b na situação.
   * O Administrador sempre que presenciar uma situação em que uma regra pode ser quebrada, deve intervir imediatamente orientando as partes pelo /b ou /pm, conforme conveniência e o que menos afetar o roleplay.
@@ -184,12 +184,12 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
 ### 1. Respeito ao Ambiente Administrativo
 * Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, **QUEBRAR INTENCIONALMENTE AS REGRAS** com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
 
-* **São maneiras de desrespeitar o jogador e o roleplay exercido:**
+* **São maneiras de desrespeitar o jogador e o roleplay exercido**
   * Desconectar-se do jogo em meio à um roleplay e/ou desconectar sua internet para forjar uma desconexão;
   * Em situações dessa natureza, o jogador tem até 5 minutos a contar do tempo da saída para reconectar.
   * Ignorar um roleplay e/ou negar-se à seguir a interpretação até um administrador comparecer no local;
   * Floodar o comando de comunicação out of character (/b) no calor do momento.
-  * Os jogadores devem interpretar em nosso servidor 100% do tempo, podendo apenas esquivar-se do IC com autorização expressa de um membro da administração, o que isso significa? Todas as ações IC serão levadas IC caso não reste comprovada quebra de regras ou denúncias. Um jogador não é autorizado a decidir por conta própria o que será interpretado ou não, sendo a única exceção as regras de roleplays sensíveis, que podem ser pausadas caso entrem na categoria de **"Roleplays Proibidos"**.
+  * Os jogadores devem interpretar em nosso servidor 100% do tempo, podendo apenas esquivar-se do IC com autorização expressa de um membro da administração, o que isso significa? Todas as ações IC serão levadas IC caso não reste comprovada quebra de regras ou denúncias. Um jogador não é autorizado a decidir por conta própria o que será interpretado ou não, sendo a única exceção as regras de roleplays sensíveis, que podem ser pausadas caso entrem na categoria de **"Roleplay's Proibidos"**.
 
 * Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat. Por exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
 
@@ -289,7 +289,7 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
 
 * Jogos de azar não possuem limites para golpes. Portanto, você participa de rodas de jogo de azar por sua conta e risco, correndo o risco de perder quantias, independentes das quais sejam e de como seja.
 
-* **Para Roubar um Jogador:**
+* **Para Roubar um Jogador**
   * Todos os assaltantes devem possuir level 2+;
   * A vítima deverá possuir level 3+;
   * O Limite para roubo será de $3.000,00.
