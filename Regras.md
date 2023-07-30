@@ -182,7 +182,7 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
 
 
 ### 1. Respeito ao Ambiente Administrativo
-* Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, QUEBRAR INTENCIONALMENTE AS REGRAS com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
+* Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, **QUEBRAR INTENCIONALMENTE AS REGRAS** com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
 
 * **São maneiras de desrespeitar o jogador e o roleplay exercido:**
   * Desconectar-se do jogo em meio à um roleplay e/ou desconectar sua internet para forjar uma desconexão;
