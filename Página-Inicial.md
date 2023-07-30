@@ -1,2 +1,2 @@
-<p align="center"><img src="https://cdn.discordapp.com/attachments/529022733808566282/634079146770956308/logo002.png" width="300" height="150"></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/1114713036184354846/1128818296884572300/logolsrp2.png"></p>
 Bem vindo a Wiki do servidor Los Santos Roleplay BR
