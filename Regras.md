@@ -135,12 +135,12 @@ Abuso do /furniture para se estender fora da forma original do seu interior resu
 
 # Regras do jogo
 
-As regras originais do LS-RP foram criadas em 2018, mas não sem antes serem avaliadas com base em outros servidores existentes no tempo. É evidente que entre 2014 a 2018 o roleplay era outro, a comunidade outra. Com o tempo a comunidade foi rejuvenescendo, e são poucos os jogadores mais antigos (aqueles que já haviam recebidos várias orientações e puxões de orelha) que aqui permanecem, o que evidencia os novos jogadores que nunca receberam essas instruções, e ao poder ler/compreender as regras das maneiras com que foram escritas, não fica claro o suficiente para atingir um resultado adequado. As regras estão obsoletas.
+> As regras originais do LS-RP foram criadas em 2018, mas não sem antes serem avaliadas com base em outros servidores existentes no tempo. É evidente que entre 2014 a 2018 o roleplay era outro, a comunidade outra. Com o tempo a comunidade foi rejuvenescendo, e são poucos os jogadores mais antigos (aqueles que já haviam recebidos várias orientações e puxões de orelha) que aqui permanecem, o que evidencia os novos jogadores que nunca receberam essas instruções, e ao poder ler/compreender as regras das maneiras com que foram escritas, não fica claro o suficiente para atingir um resultado adequado. As regras estão obsoletas.
 
-Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou por uma reescrita e reestruturação das regras, de modo que ficasse mais objetivo e simples, com menos categorias e mais exemplos. É uma tentativa de frear quebras de desenvolvimento e equiparar combates.
+> Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou por uma reescrita e reestruturação das regras, de modo que ficasse mais objetivo e simples, com menos categorias e mais exemplos. É uma tentativa de frear quebras de desenvolvimento e equiparar combates.
 
 
-### 0. ATUAÇÃO DAS EQUIPES ADMINISTRATIVAS
+### 0. Atuação das Esquipes Administrativas
 * A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
 
 * Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
@@ -153,13 +153,13 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
   * Deixar de punir jogadores cujo quais não foi constatada e observada de maneira imediata via /spec ou presença IG.
   * A proibição de interferir em roleplays cujo esteja envolvido de alguma forma, devendo em caso de quebra de regras solicitar outro administrador ou postar uma denúncia do fórum.
   * A proibição de usar comandos administrativos para fins próprios como /ir, /trazer, /repararveiculo, /reabastecer, /areviver, /refundar e outros que impactem diretamente na jogabilidade. O Administrador quando fora de serviço é um jogador comum.
-  * Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.
+`Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.`
   * Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
 
 * Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
 
 
-### 1. RESPEITO AO AMBIENTE ADMINISTRATIVO
+### 1. Respeito ao Ambiente Administrativo
 * Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, QUEBRAR INTENCIONALMENTE AS REGRAS com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
 
 * São maneiras de desrespeitar o jogador e o roleplay exercido:
@@ -182,10 +182,10 @@ Punição: Desrespeitos a jogadores, se negar a executar roleplays e outras queb
   * A quebra intencional de regras, como aplicar um Charackter Kill para proibir o jogador de jogar momentaneamente, mas nunca chegar a postar o tópico da solicitação de CK.
   * Quebrar uma regra em razão de ter sofrido uma quebra de regra.
   * O tumulto intencional de qualquer natureza que afete a interpretação do roleplay no geral.
-Lembrando sempre que, jogadores que se encontram junto a outros que quebram uma regra, possuem também devida participação na infração mas em menor proporção. É dever dos jogadores acima de monitorarem a si mesmos, também monitorar a qualidade de roleplay daqueles que se encontram com você. Por Exemplo, se você está em um assalto, o jogador opta por roubar acima do permitido, você é também culpado (em menor proporção) por deixar com que a regra tenha sido quebrada.
+`Lembrando sempre que, jogadores que se encontram junto a outros que quebram uma regra, possuem também devida participação na infração mas em menor proporção. É dever dos jogadores acima de monitorarem a si mesmos, também monitorar a qualidade de roleplay daqueles que se encontram com você. Por Exemplo, se você está em um assalto, o jogador opta por roubar acima do permitido, você é também culpado (em menor proporção) por deixar com que a regra tenha sido quebrada.`
 
 
-### 2. INTERPRETAÇÃO DO PERSONAGEM
+### 2. Interpretação de Personagem
 * O personagem é o bem mais valioso de todo interpretador, então deve ser interpretado de maneira coesa e correta. Você não pode elaborar uma história do personagem e fugir do seguimento elaborado, bem como, não pode criar seu personagem 'pronto' para a vida.
 Desenvolva seu personagem com base em sua história, suas características, faça o desenvolvimento do personagem e crie, de forma literal, uma personalidade única que possa justificar as ações do seu personagem. Seu desenvolvimento não pode fugir dos padrões da realidade, como um criminoso de rua que milagrosamente se torna milionário, ou um estelionatário que se torna um policial, isto também vale para criminosos que ligam para a polícia para denunciar algum crime fútil.
 
@@ -212,7 +212,7 @@ Essa regra vale para todos os lados. Sejam federais, membros do governo, policia
 
   * 2.5 Deathmatch:Deathmatching/DM é caracterizado como matar outros jogadores sem qualquer motivo aparente ou com motivos insuficientes/fúteis. Isso também inclui revenge kill, que é quando você é morto por determinado jogador e volta para lhe matar. Quando algum personagem morre para outro, ele esquece as circunstâncias de sua morte, quem lhe matou e toda sua relação com aquele personagem.
 Se você sofrer dano e for salvo pela LAFD enquanto estiver brutalmente ferido, você pode interpretar o roleplay e interpretar que foi salvo. Se você for certificado como morto, você não é autorizado a interpretar vida e, consequentemente, não é autorizado a interpretar o que se passou com seu personagem. Se você não sabe porque foi morto por outro jogador, você precisa perguntar. Se você mata alguém no servidor é obrigação sua apresentar o motivo. Você não precisa mostrar as provas que o levaram a assassinar o jogador.
-> Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos. Para jogadores com quebra grave na linha de desenvolvimento, seu personagem será morto permanentemente.
+`Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos. Para jogadores com quebra grave na linha de desenvolvimento, seu personagem será morto permanentemente.`
 
 * **São Exemplos da quebra de regra de Metageming:**
   * Você lê a TAG de Ernald Hudson em cima de sua cabeça durante o assalto, e ao ligar para a polícia fala que foi roubado por Ernald Hudson sem nem o conhecer previamente In Game, nem saber seu nome.
@@ -249,7 +249,7 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
   * O uso de veículos para atropelar jogadores sem o devido roleplay;
 
 
-### 3. ROLEPLAYS SENSÍVEIS E PROIBIDOS
+### 3. Roleplay's Sensíveis e Proibidos
 * Mesmo que o ambiente do servidor seja totalmente interpretável, existem alguns roleplays em que para regular a jogabilidade necessitam de restrições, e aqueles que em razão de sua natureza sensível devem ser proibidos. Muitas dessas regulações de dão ao motivo de que é necessário proteger novatos, proteger jogadores de abusos da física do samp, e proteger jogadores menores de idade e sensíveis de roleplays pesados.
 
 * Já em razão na natureza sensível do roleplay, outros roleplays como (Tortura, Estupro, Assédio e outras dramatizações extremamente perturbadoras) carecem da autorização OOC de todos os envolvidos, principalmente a vítima e aqueles que por perto estejam no momento do roleplay.
@@ -284,30 +284,31 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
   * Para iniciar um roleplay de golpe são necessários ao menos 8 SD's Online.
   * Jogadores vítimas de golpe não podem sofrer novos golpes pelo mesmo grupo em um prazo de 24 horas.
 
-* SÃO CONSIDERADAS ÁREAS SEGURAS:
+* São Consideradas Áreas Seguras
   * Áreas Seguras são locais restritos a cometimento de crimes contra jogadores em razão de uma inconsistência com o cometimento de crimes nessas regiões em situações reais. Para exercer qualquer tipo de crime NO INTERIOR DESSES LOCAIS, é necessária pre autorização administrativa. Porém, você é autorizado a cometer crimes nestes locais se a situação se estende de outro local até a área verde. Exemplo:
    * Adam Smith persegue Christopher Diro para lhe matar, só que a perseguição iniciou-se em Idlewood e foi até o departamento de polícia na Pershing Square. Adam pode matar Christopher, mas sofrerá as consequências de ter sido observado pelas câmeras de segurança.
-  * Para este fim, são consideradas áreas seguras:
+
+* Para este fim, são consideradas áreas seguras:
   * Spawn Civil (Unity Station e Aeroporto);
   * Los Santos Sheriff's Department - Willowfield, East Los Santos, Palomino Creek ou DIlimore;
   * Indústrias - Utilizadas em Geral, pelo Caminhoneiros, inclusive Navio;
-Bancos;
+* Bancos;
   * Pershing Square;
   * Hospitais;
   * Vice City;
   * Em Locais com restrição temporária, observados pela administração;
   * Oficinas;
-> Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos.
+`Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos.`
 > Jogadores que de alguma forma estiverem quebrando as regras de roubo e golpe serão severamente punidos. As regras são ditadas não apenas para manter o controle da qualidade do roleplay, no caso das armas. Mas também a justiça de levar um valor considerável sem prejudicar o jogador assaltado em razão de limitações do servidor no caso de comprar carros, casas, propriedades e realizar transações, e também exageros interpretativos com a necessidade de sempre andar armado "até os dentes" para cometer ações simples e que em comparação com as consequências de ser preso com aquela arma, são fúteis.
 
 
-### 4. ABUSO DE FÍSICA E MODIFICAÇÕES ILEGAIS
+### 4. Abuso de Física e Modificações Ilegais
 * O GTA SA é um jogo antigo e, consequentemente, possui um longo histórico de existência. Já foram desenvolvidos inúmeras modificações que procuram beneficiar o jogador ou terceiros, tanto na plataforma do SA-MP quanto em outras plataformas de GTA SA online. O uso de tais modificações é proibido. Keybinders para comandos como /me e /do são expressamente proibidos. O uso de keybinders só é permitido quando são utilizados no /ame e no /ado.
 
 * O uso de camhack (movimentação de câmera) é permitido para todos os jogadores para edição de screenshots, apenas. Todas as demais modificações que causam vantagem a jogadores, de qualquer natureza, são proibidos.
 
 * Desta forma, em razão da idade do jogo, a física do GTA San Andreas é muito limitada e surrealista para quem joga San Andreas Multiplayer. Muitas coisas que acontecem no GTA não são possíveis na vida real. Utilizar de pequenos "erros" da física do GTA SA é abusar de sua física para benefícios próprios ou de terceiros.
-> Punição: Para abusos da física do SAMP, a punição não será menor que 60 minutos e maior que 600 minutos. Para uso de modificações ilegais, o jogador será BANIDO e deverá comprovar via Ban Appeal que não houveram prejudicados.
+`Punição: Para abusos da física do SAMP, a punição não será menor que 60 minutos e maior que 600 minutos. Para uso de modificações ilegais, o jogador será BANIDO e deverá comprovar via Ban Appeal que não houveram prejudicados.`
 
 * São Exemplos da quebra de Abuso da Física do Samp:
   * Bunnyhopping — pular inúmeras vezes para chegar ao local mais rápido;
