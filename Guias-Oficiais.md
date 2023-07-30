@@ -1,41 +1,43 @@
 <p align="center"><img src="https://media.discordapp.net/attachments/996580187770732585/1135288768484618320/FREFRE.png"></p>
 
+***
+
 # Como Jogar no Servidor
 
 ## Introdução
-Este guia foi criado para jogadores que não possuem nenhuma instrução em roleplay, ou para os que já possuem e desejam aprimorar suas habilidades interpretativas.
 
-* **Afinal de contas, o que é roleplay?**
+### Afinal de contas, o que é roleplay?
 
 Role-playing game, também conhecido como RPG, é um tipo de jogo em que os jogadores assumem papéis de personagens e criam narrativas colaborativamente. O progresso de um jogo se dá de acordo com um sistema de regras predeterminado, dentro das quais os jogadores podem improvisar livremente. Dos tabuleiros para os computadores, o roleplay tem sido MUITO atraente para todos os tipos de jogadores. A diferença na plataforma San Andreas Multiplayer entre RPG e ROLEPLAY é enorme. Os servidores de RPG possuem pouquíssimas regras interpretativas; são mais servidores livres, em que qualquer um entra e joga, ou um servidor que qualquer pessoa escreve do jeito que quer. Servidores conhecidos de RPG até dispõe de chats OOC e IC mas não levam a sério esses contextos como devem ser levados.
 
-* Aqui, você assume um personagem. Se eu tenho meus 18 anos, jogo SA-MP e quero criar um personagem, eu devo seguir a temática do servidor.
+Aqui, você assume um personagem. Se eu tenho meus 18 anos, jogo SA-MP e quero criar um personagem, eu devo seguir a temática do servidor.
 Este nosso servidor tem como temática Los Santos — cidade do game GTA San Andreas — que possui como modelo interpretativo o país dos Estados Unidos. Por isso, a gente interpreta as máfias de lá, as gangues de lá, os motoclubes de lá, sem nada abrasileirado.
 
-* **1. Como eu faço pra criar meu personagem?**
-  * Se você leu até aqui e entendeu TUDO, ótimo! Você ao menos sabe como é o roleplay. Para criar o seu personagem, você deve escolher um nome de acordo com a temática do servidor. Como a temática é Estados Unidos, nos anos atuais (2019 no caso desta postagem), você deve procurar um Nome_Sobrenome de acordo com os EUA. Use [este site](https://www.fakenamegenerator.com/advanced.php?t=country&n%5B%5D=us&c%5B%5D=us&gen=100&age-min=19&age-max=85) se quiser criar um personagem americano. Seu personagem pode ser americano, pode ter vindo de outro país, pode fazer o que você quiser que ele faça! O único requisito é você criar uma história.
+### 1. Como eu faço pra criar meu personagem?
+Se você leu até aqui e entendeu **TUDO**, ótimo! Você ao menos sabe como é o roleplay. Para criar o seu personagem, você deve escolher um nome de acordo com a temática do servidor. Como a temática é Estados Unidos, nos anos atuais, você deve procurar um Nome e Sobrenome de acordo com os EUA. Seu personagem pode ser americano, pode ter vindo de outro país, pode fazer o que você quiser que ele faça! O único requisito é você criar uma história.
 
-  * 1.1. Como eu crio uma história?
-    * Para criar uma história, você deve escrever:
-    * De onde seu personagem veio;
-    * Como e quem ele é;
-    * Quais são as características pessoais dele;
-    * Quais são as vontades dele, como ele é e como ele andará em Los Santos
-    * Você basicamente recita o passado dele. O futuro quem irá escrever é você em nosso servidor!
+* 1.1. Como eu crio uma história?
+  * Para criar uma história, você deve escrever:
+  * De onde seu personagem veio;
+  * Como e quem ele é;
+  * Quais são as características pessoais dele;
+  * Quais são as vontades dele, como ele é e como ele andará em Los Santos
+  * Você basicamente recita o passado dele. O futuro quem irá escrever é você em nosso servidor!
 
-  * 2. Como eu jogo?
-    * Agora, você precisa passar no User Control Panel (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
+* 2. Como eu jogo?
+  * Agora, você precisa passar no **User Control Panel** (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
 
 ## Como jogar
 Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhecimento de tudo isto, você precisa seguir fixamente e atentamente às [Regras do Jogo](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras). Você precisa compreender cada uma delas, agora! Compreenda as nossas diretrizes e guia:
 
-* **Diretriz 1:** respeito e seriedade
-  * Você não pode entrar no servidor e desrespeitar nenhum admin. Isso é passível de banimento permanente, independente do nível administrativo que o administrador for
-  * Você não pode sair do servidor no meio de um roleplay
-  * Você tem de respeitar QUALQUER UM, porque xingamentos diretos á jogadores também são passíveis de banimento
-  * Você não pode floodar nenhum chat
-* **Diretriz 2:** IN CHARACTER (IC) e OUT OF CHARACTER (OOC)
-  * IC é quando você se comunica por chats e ações DENTRO do personagem. Se você é o Gabriel, e está interpretando o personagem Lawrence_Smith, você será o personagem Lawrence_Smith. Você deve escrever da maneira correta e ser ele. É como se fosse uma segunda vida ali.
+### Diretriz 1: Respeito e Seriedade
+* Você não pode entrar no servidor e desrespeitar nenhum admin. Isso é passível de banimento permanente, independente do nível administrativo que o administrador for
+* Você não pode sair do servidor no meio de um roleplay
+* Você tem de respeitar QUALQUER UM, porque xingamentos diretos á jogadores também são passíveis de banimento
+* Você não pode floodar nenhum chat
+
+### Diretriz 2: In Character (IC) e Out Of Character (OOC)
+* IC é quando você se comunica por chats e ações **DENTRO** do personagem. Se você é o Gabriel, e está interpretando o personagem Lawrence_Smith, você será o personagem Lawrence_Smith. Você deve escrever da maneira correta e ser ele. É como se fosse uma segunda vida ali.
 
 > OOC é quando você se comunica por chats e de maneira OOC. O fórum é uma ferramenta OOC, por exemplo.
 
