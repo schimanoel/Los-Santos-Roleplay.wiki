@@ -1,3 +1,5 @@
+<p align="center"><img src="https://media.discordapp.net/attachments/996580187770732585/1135288768484618320/FREFRE.png"></p>
+
 # Como Jogar no Servidor
 
 ## Introdução
