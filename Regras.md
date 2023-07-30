@@ -141,23 +141,22 @@ Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou po
 
 
 ### 0. ATUAÇÃO DAS EQUIPES ADMINISTRATIVAS
-A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
+* A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
 
-Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
-Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
+* Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
+* Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
 Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser respeitada imediatamente, e criticada posteriormente se for o caso em seu discord ou discord público do servidor.
-Se encontram nas prerrogativas do administrador:
-Spectar jogadores com a finalidade de coibir quebras de regras, excessos e outros assuntos relacionados a qualidade de roleplay gerado.
-Punir jogadores conforme o "Manual de Conduta Administrativa", se e quando necessário, observando entre outros fatores o histórico do jogador, o dano causado, e a ausência ou presença de necessidade de orientação via /b na situação.
-O Administrador sempre que presenciar uma situação em que uma regra pode ser quebrada, deve intervir imediatamente orientando as partes pelo /b ou /pm, conforme conveniência e o que menos afetar o roleplay.
-Deixar de punir jogadores cujo quais não foi constatada e observada de maneira imediata via /spec ou presença IG.
-A proibição de interferir em roleplays cujo esteja envolvido de alguma forma, devendo em caso de quebra de regras solicitar outro administrador ou postar uma denúncia do fórum.
-A proibição de usar comandos administrativos para fins próprios como /ir, /trazer, /repararveiculo, /reabastecer, /areviver, /refundar e outros que impactem diretamente na jogabilidade. O Administrador quando fora de serviço é um jogador comum.
-Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.
-Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
+* Se encontram nas prerrogativas do administrador:
+  * Spectar jogadores com a finalidade de coibir quebras de regras, excessos e outros assuntos relacionados a qualidade de roleplay gerado.
+  * Punir jogadores conforme o "Manual de Conduta Administrativa", se e quando necessário, observando entre outros fatores o histórico do jogador, o dano causado, e a ausência ou presença de necessidade de orientação via /b na situação.
+  * O Administrador sempre que presenciar uma situação em que uma regra pode ser quebrada, deve intervir imediatamente orientando as partes pelo /b ou /pm, conforme conveniência e o que menos afetar o roleplay.
+  * Deixar de punir jogadores cujo quais não foi constatada e observada de maneira imediata via /spec ou presença IG.
+  * A proibição de interferir em roleplays cujo esteja envolvido de alguma forma, devendo em caso de quebra de regras solicitar outro administrador ou postar uma denúncia do fórum.
+  * A proibição de usar comandos administrativos para fins próprios como /ir, /trazer, /repararveiculo, /reabastecer, /areviver, /refundar e outros que impactem diretamente na jogabilidade. O Administrador quando fora de serviço é um jogador comum.
+  * Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.
+  * Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
 
-Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
-
+* Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
 
 
 ### 1. RESPEITO AO AMBIENTE ADMINISTRATIVO
@@ -185,7 +184,6 @@ Punição: Desrespeitos a jogadores, se negar a executar roleplays e outras queb
   * O tumulto intencional de qualquer natureza que afete a interpretação do roleplay no geral.
 Lembrando sempre que, jogadores que se encontram junto a outros que quebram uma regra, possuem também devida participação na infração mas em menor proporção. É dever dos jogadores acima de monitorarem a si mesmos, também monitorar a qualidade de roleplay daqueles que se encontram com você. Por Exemplo, se você está em um assalto, o jogador opta por roubar acima do permitido, você é também culpado (em menor proporção) por deixar com que a regra tenha sido quebrada.
 
-***
 
 ### 2. INTERPRETAÇÃO DO PERSONAGEM
 O personagem é o bem mais valioso de todo interpretador, então deve ser interpretado de maneira coesa e correta. Você não pode elaborar uma história do personagem e fugir do seguimento elaborado, bem como, não pode criar seu personagem 'pronto' para a vida.
@@ -246,7 +244,6 @@ Bater em um jogador e levar ele a ser morto/brutalmente ferido por um xingamento
 Realizar um drive-by descuidado e acertar muitos jogadores que não tem haver com a cena; - Compreende-se como aceitável uma quantidade de jogadores devido a falta de mira ou afins;
 O uso de veículos para atropelar jogadores sem o devido roleplay;
 
-***
 
 ### 3. ROLEPLAYS SENSÍVEIS E PROIBIDOS
 Mesmo que o ambiente do servidor seja totalmente interpretável, existem alguns roleplays em que para regular a jogabilidade necessitam de restrições, e aqueles que em razão de sua natureza sensível devem ser proibidos. Muitas dessas regulações de dão ao motivo de que é necessário proteger novatos, proteger jogadores de abusos da física do samp, e proteger jogadores menores de idade e sensíveis de roleplays pesados.
@@ -297,7 +294,6 @@ Oficinas;
 Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos.
 Jogadores que de alguma forma estiverem quebrando as regras de roubo e golpe serão severamente punidos. As regras são ditadas não apenas para manter o controle da qualidade do roleplay, no caso das armas. Mas também a justiça de levar um valor considerável sem prejudicar o jogador assaltado em razão de limitações do servidor no caso de comprar carros, casas, propriedades e realizar transações, e também exageros interpretativos com a necessidade de sempre andar armado "até os dentes" para cometer ações simples e que em comparação com as consequências de ser preso com aquela arma, são fúteis.
 
-***
 
 ### 4. ABUSO DE FÍSICA E MODIFICAÇÕES ILEGAIS
 O GTA SA é um jogo antigo e, consequentemente, possui um longo histórico de existência. Já foram desenvolvidos inúmeras modificações que procuram beneficiar o jogador ou terceiros, tanto na plataforma do SA-MP quanto em outras plataformas de GTA SA online. O uso de tais modificações é proibido. Keybinders para comandos como /me e /do são expressamente proibidos. O uso de keybinders só é permitido quando são utilizados no /ame e no /ado.
