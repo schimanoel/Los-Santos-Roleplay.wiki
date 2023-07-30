@@ -2,34 +2,40 @@
 
 ### 1. Senso Comum
 * Você não pode auxiliar jogadores no questionário inicial, lhes concebendo as perguntas de resposta, isto é uma ofensa grave. Tentar camuflar sua real identidade (utilizando VPS, proxy, contas falsas e outros métodos/programas) é proibido em todas as nossas plataformas.
-Punição: Advertência verbal até banimento temporário, dependendo da gravidade.
+
+`Punição: Advertência verbal até banimento temporário, dependendo da gravidade.`
 
 ### 2. Segurança da Conta
 
 * Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em TODAS as nossas plataformas.
 * Seu IP, sua conta e suas informações pessoais são de TOTAL RESPONSABILIDADE sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houve algo com a sua conta e algum jogador a invadiu, arque com as consequências.
-Punição: Banimento temporário ou permanente, dependendo da gravidade.
+
+`Punição: Banimento temporário ou permanente, dependendo da gravidade.`
 
 ### 3. Ban Evading
 * Você NÃO pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. Exemplos:
 João é banido do servidor. Ele cria outra UCP para se logar novamente.
 Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta e loga.
-Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.
+
+`Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.`
 
 ### 4. Venda de Bens do Los Santos Roleplay
 * Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. Exemplos:
 Vender modificações do GTA por dinheiro IC.
 Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
 Comprar donate e vender para outro player por dinheiro in-game.
-Punição: Banimento temporário ou banimento permanente, dependendo da gravidade.
+
+`Punição: Banimento temporário ou banimento permanente, dependendo da gravidade.`
 
 ### 5. Nomes Ilegais
 * É estritamente proibido o uso de nome de pessoas famosas no jogo, ou nomes que insinuem alguma brincadeira (como Cuca Beludo & outros).
-Punição: Inabilitação da conta.
+
+`Punição: Suspensão da conta.`
 
 ### 6. Transferência de Bens
 * No Los Santos Roleplay é estritamente proibido a transferência de bens para outras contas sem permissão administrativa. Para que você transfira seus bens para outra conta, é necessário que você tenha uma autorização expressa de um Lead Admin ou de um Management.
-Punição: Banimento temporário ou permanente da conta dependendo da gravidade & remoção dos bens, sem direito à ressarcimento.
+
+`Punição: Banimento temporário ou permanente da conta dependendo da gravidade & remoção dos bens, sem direito à ressarcimento.`
 
 ***
 
@@ -37,22 +43,27 @@ Punição: Banimento temporário ou permanente da conta dependendo da gravidade 
 
 ### 1. Cortesia Comum
 * No fórum do Los Santos Roleplay, você não está autorizado a trollar ou denegrir a imagem de alguém. Você não pode praticar racismo, homofobia ou bullying. Toda atitude que você tomar contra algum jogador cujo objetivo seja denegrir sua imagem ou inferiorizar este, será caracterizado como quebra da regra de cortesia comum. Conteúdos pornográficos ou impróprios em geral também não são aceitos em nosso fórum.
-Punição: Advertência no fórum até banimento permanente, dependendo da gravidade.
+
+`Punição: Advertência no fórum até banimento permanente, dependendo da gravidade.`
 
 ### 2. Metagaming
+
 * As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum
 In character.
-Punição: Banimento temporário ou permanente, no fórum e in-game, dependendo da gravidade.
+`Punição: Banimento temporário ou permanente, no fórum e in-game, dependendo da gravidade.`
+
 
 ### 3. Não modere outros jogadores
 * Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador. Exemplos:
 Não poste aqui, você vai ser banido!
 Para de flamme no meu tópico, você vai ser advertido!
-Punição: Advertência no fórum até banimento temporário, dependendo da gravidade.
+
+`Punição: Advertência no fórum até banimento temporário, dependendo da gravidade.`
 
 ### 4. Tamanho da assinatura
 * A sua assinatura não pode passar de 250px de altura. Mantenha ela nestes padrões para evitar poluição visual no fórum do LS-RP.
-Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.
+
+`Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.`
 
 ***
 
@@ -60,34 +71,39 @@ Punição: Advertência até banimento temporário e remoção da assinatura, de
 
 ### 1. Cortesia Comum
 * Siga as regras do servidor, elas podem ser encontradas em #regras, na sessão de "informações". Sem assédio, intimidação ou trolling - isso inclui o racismo, discriminação, homofobia, discussões religiosas, a ponto de causar incômodo a terceiros e etc. Não floodar, spammar ou anunciar. Não se passar por outros jogadores (especialmente membros da equipe), alterando o apelido e/ou nickname. Nenhuma postagem de vídeos ou imagens grotescas. Nenhuma discussão ou divulgação de material protegido por direitos autorais, como jogos e filmes.
-Punição: Banimento temporário ou permanente, dependendo da gravidade.
+
+`Punição: Banimento temporário ou permanente, dependendo da gravidade.`
 
 ### 2. Metagaming
 * O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming. Exemplos:
 Alguém quer comprar o meu Squallo?
 Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
-Punição: Banimento temporário ou permanente, no discord e in-game, dependendo da gravidade.
+
+`Punição: Banimento temporário ou permanente, no discord e in-game, dependendo da gravidade.`
 
 ### 3. Uso indevido dos canais
 * É expressamente proibido a utilização errônea dos canais de chat do servidor. Cada canal tem sua funcionalidade, então respeite.
-Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias
+
+`Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 4. Nenhum conteúdo inapropriado
 * Você não tem permissão para enviar links para conteúdo pornográfico ou inapropriado no chat público do Discord oficial do servidor.
 Temos muitos jogadores menores de idade em nossa comunidade e, embora a maioria deles não se importe com a publicação dos links, você ainda precisa se lembrar de que alguém pode se sentir perturbado ou simplesmente ter problemas clicando no link com os pais assistindo.
-Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias
+
+`Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 5. Respeite todos os usuários
 * Você deve respeitar todos os usuários do Discord oficial do servidor o tempo todo.
 Nosso objetivo é manter a comunidade em um local agradável e, para que possamos fazê-lo, algumas regras básicas precisam ser implementadas.
 Isso inclui:
-Desrespeitar os membros da comunidade.
-Desrespeitar os administradores.
-Comunicar com os outros com a única intenção de insultá-los/perturbá-los.
-Participar de uma discussão com a única intenção de insultar os envolvidos.
-Provocando outros membros/administradores da comunidade.
-Alterar seu nome para algo imoral para potencialmente irritar/insultar outros usuários.
-Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias
+  * Desrespeitar os membros da comunidade.
+  * Desrespeitar os administradores.
+  * Comunicar com os outros com a única intenção de insultá-los/perturbá-los.
+  * Participar de uma discussão com a única intenção de insultar os envolvidos.
+  * Provocando outros membros/administradores da comunidade.
+  * Alterar seu nome para algo imoral para potencialmente irritar/insultar outros usuários.
+
+`Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 6. Divulgação de outros servidores
 * Você não pode divulgar outros servidores em nosso discord, isso inclui também videos de youtube que divulgam diretamente outros servidores.
@@ -112,6 +128,7 @@ Isso inclui:
   * **Membros normais:** Casas / apartamentos serão removidos após 14 dias (2 semanas) de inatividade.
   * **Membros Premium:** Casas / apartamentos serão removidos após 21 dias (3 semanas) de inatividade.
   * **Membros banidos:** Casas / apartamentos serão removidos após a proibição ser emitida.
+
 (Se a proibição for para evasão e for incorreta, a propriedade pode ser devolvida)
 Fazer o login de vez em quando para evitar que sua propriedade seja vendida por um administrador é uma violação direta das regras e resultará em uma punição junto com remoção da propriedade. Nenhum reembolso é dado.
 Por favor, contate o Head of Properties diretamente através de um fórum PM se você quiser discutir sua situação e obter um período de inatividade prolongado temporário.
@@ -135,9 +152,9 @@ Abuso do /furniture para se estender fora da forma original do seu interior resu
 
 # Regras do jogo
 
-> As regras originais do LS-RP foram criadas em 2018, mas não sem antes serem avaliadas com base em outros servidores existentes no tempo. É evidente que entre 2014 a 2018 o roleplay era outro, a comunidade outra. Com o tempo a comunidade foi rejuvenescendo, e são poucos os jogadores mais antigos (aqueles que já haviam recebidos várias orientações e puxões de orelha) que aqui permanecem, o que evidencia os novos jogadores que nunca receberam essas instruções, e ao poder ler/compreender as regras das maneiras com que foram escritas, não fica claro o suficiente para atingir um resultado adequado. As regras estão obsoletas.
+As regras originais do LS-RP foram criadas em 2018, mas não sem antes serem avaliadas com base em outros servidores existentes no tempo. É evidente que entre 2014 a 2018 o roleplay era outro, a comunidade outra. Com o tempo a comunidade foi rejuvenescendo, e são poucos os jogadores mais antigos (aqueles que já haviam recebidos várias orientações e puxões de orelha) que aqui permanecem, o que evidencia os novos jogadores que nunca receberam essas instruções, e ao poder ler/compreender as regras das maneiras com que foram escritas, não fica claro o suficiente para atingir um resultado adequado. As regras estão obsoletas.
 
-> Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou por uma reescrita e reestruturação das regras, de modo que ficasse mais objetivo e simples, com menos categorias e mais exemplos. É uma tentativa de frear quebras de desenvolvimento e equiparar combates.
+Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou por uma reescrita e reestruturação das regras, de modo que ficasse mais objetivo e simples, com menos categorias e mais exemplos. É uma tentativa de frear quebras de desenvolvimento e equiparar combates.
 
 
 ### 0. Atuação das Esquipes Administrativas
@@ -153,8 +170,10 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
   * Deixar de punir jogadores cujo quais não foi constatada e observada de maneira imediata via /spec ou presença IG.
   * A proibição de interferir em roleplays cujo esteja envolvido de alguma forma, devendo em caso de quebra de regras solicitar outro administrador ou postar uma denúncia do fórum.
   * A proibição de usar comandos administrativos para fins próprios como /ir, /trazer, /repararveiculo, /reabastecer, /areviver, /refundar e outros que impactem diretamente na jogabilidade. O Administrador quando fora de serviço é um jogador comum.
+
 `Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.`
-  * Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
+  
+* Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
 
 * Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
 
@@ -172,7 +191,9 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
 * Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat. Por exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
 
 * Em nosso servidor, interpretamos Los Santos, que fica no estado fictício de San Andreas (Los Angeles e Califória respectivamente). San Andreas tem economia, leis, constituição e estrutura própria, se assimilando na vida real mas com diferenças que podem ser ocasionadas tanto por inviabilidade de trazer aspectos para o roleplay, ou alterações que aconteceram devido a algum acontecimento IG. Todos os acontecimentos da história do servidor podem ser considerados para fins interpretativos e terem ações que inclusive não acontecem na Califórnia, e sim em outros Estados, desde que respeitados os devidos processos legais, como uma criação de lei, a criação de uma força tarefa, entre outros.
-Punição: Desrespeitos a jogadores, se negar a executar roleplays e outras quebras desta regra são puníveis com não menos que 120 minutos, não mais que 900 minutos. Xingamentos a jogadores ou administradores, de qualquer natureza, resultará em banimento da conta.
+
+`Punição: Desrespeitos a jogadores, se negar a executar roleplays e outras quebras desta regra são puníveis com não menos que 120 minutos, não mais que 900 minutos. Xingamentos a jogadores ou administradores, de qualquer natureza, resultará em banimento da conta.`
+
 * São Exemplos da quebra de regra:
   * Floodar o /b com xingamentos ou com qualquer intuito de tumultuar o ambiente administrativo.
   * Usar o /b para informar que denunciará jogadores na situação. (Essa informação deve ser transmitida via /pm).
@@ -212,13 +233,14 @@ Essa regra vale para todos os lados. Sejam federais, membros do governo, policia
 
   * 2.5 Deathmatch:Deathmatching/DM é caracterizado como matar outros jogadores sem qualquer motivo aparente ou com motivos insuficientes/fúteis. Isso também inclui revenge kill, que é quando você é morto por determinado jogador e volta para lhe matar. Quando algum personagem morre para outro, ele esquece as circunstâncias de sua morte, quem lhe matou e toda sua relação com aquele personagem.
 Se você sofrer dano e for salvo pela LAFD enquanto estiver brutalmente ferido, você pode interpretar o roleplay e interpretar que foi salvo. Se você for certificado como morto, você não é autorizado a interpretar vida e, consequentemente, não é autorizado a interpretar o que se passou com seu personagem. Se você não sabe porque foi morto por outro jogador, você precisa perguntar. Se você mata alguém no servidor é obrigação sua apresentar o motivo. Você não precisa mostrar as provas que o levaram a assassinar o jogador.
+
 `Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos. Para jogadores com quebra grave na linha de desenvolvimento, seu personagem será morto permanentemente.`
 
 * **São Exemplos da quebra de regra de Metageming:**
   * Você lê a TAG de Ernald Hudson em cima de sua cabeça durante o assalto, e ao ligar para a polícia fala que foi roubado por Ernald Hudson sem nem o conhecer previamente In Game, nem saber seu nome.
 Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meios OOC, como o /pm. Adam Smith vai até o local onde Johnson está e mata o assaltante;
 
-* São Exemplos da quebra de regra de Powergame:
+* **São Exemplos da quebra de regra de Powergame:**
   * Usar um /me indicando que bateu em determinado jogador e ele saiu voando;
   * Pular muros altos com armas longas em mão sem executar nenhuma ação;
   * Ser imobilizado, seja com taser ou beanbag, levantar e sair correndo;
@@ -231,7 +253,7 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
   * Você não pode recuperar sua vida mediante um combate (tiroteio, briga ou o que seja que cause danos).
   * Armas pesadas (como MP5, M4, AK-47, Sniper e Country Rifle) precisam de uma interpretação para serem sacadas. Armas médias/pequenas (como Desert Eagle, Colt 45, Silenced Pistol, UZI e TEC-9) não precisam de um roleplay para serem sacadas, basta apenas scrollar a arma.
 
-* São Exemplos da quebra de regra de Non Fear:
+* **São Exemplos da quebra de regra de Non Fear:**
   * Combater ou "comprar briga" com grupo visivelmente maior que o seu;
   * Invadir Turfs ou áreas de facções sem o devido prévio roleplay;
   * Entrar em áreas de gangues sem o devido conhecimento técnico para tal;
@@ -242,7 +264,7 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
   * Criar seu jogador como Negro, mas trocar de "skin" para um personagem branco;
   * Oferecer-se, sem o devido roleplay, a vender armas para jogadores desconhecidos;
 
-* São Exemplos da quebra de regra de Deathmatch:
+* **São Exemplos da quebra de regra de Deathmatch:**
   * Matar um jogador por ter esbarrado em você na rua;
   * Bater em um jogador e levar ele a ser morto/brutalmente ferido por um xingamento;
   * Realizar um drive-by descuidado e acertar muitos jogadores que não tem haver com a cena; - Compreende-se como aceitável uma quantidade de jogadores devido a falta de mira ou afins;
@@ -263,7 +285,7 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
 
 * Jogos de azar não possuem limites para golpes. Portanto, você participa de rodas de jogo de azar por sua conta e risco, correndo o risco de perder quantias, independentes das quais sejam e de como seja.
 
-* Para Roubar um Jogador:
+* **Para Roubar um Jogador:**
   * Todos os assaltantes devem possuir level 2+;
   * A vítima deverá possuir level 3+;
   * O Limite para roubo será de $3.000,00.
@@ -271,34 +293,36 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
   * Não será permitido, por fins de realismo, o uso de armas que não podem ser scrolladas sem roleplay - vide regra Powergaming - para o cometimento de assalto. Qualquer uso deste armamento no momento do assalto, ou logo após este ao ser perseguido/trocar tiro com a polícia será passível de punição.
   * Não é permitido que roleplays de roubo aconteçam em sequência maior a três dentro de um período de duas horas. Os jogadores devem interpretar medos e receios de serem presos, capturados ou mortos. Jogadores assaltados não podem ser roubados pelos mesmos criminosos dentro desse período.
 
-* Para Efetuar um Assalto a Banco:
+* **Para Efetuar um Assalto a Banco**
   * Todos os assaltantes devem possuir level 3+;
   * O Limite para roubo será condicionado a qualidade do roleplay;
   * Para iniciar um roleplay de roubo a banco são necessários ao menos 12 SD's Online e prévia autorização administrativa de um GA3+.
   * Observe que será necessário apresentar todo o roleplay de planejamento e jogadores envolvidos.
 
-* Para aplicar um Golpe no Jogador:
+* **Para aplicar um Golpe no Jogador**
   * Todos os envolvidos (vítima e golpistas) devem possuir level 4+;
   * O limite de subtração de dinheiro em um golpe será de $120.000,00.
   * Casas e veículos podem ser subtraídos em golpes, mas devem ser acompanhados de uma pré autorização administrativa em razão de que se mal feito, seria um roleplay xulo que só prejudicaria uma das partes sem motivo.
   * Para iniciar um roleplay de golpe são necessários ao menos 8 SD's Online.
   * Jogadores vítimas de golpe não podem sofrer novos golpes pelo mesmo grupo em um prazo de 24 horas.
 
-* São Consideradas Áreas Seguras
+* **São Consideradas Áreas Seguras**
   * Áreas Seguras são locais restritos a cometimento de crimes contra jogadores em razão de uma inconsistência com o cometimento de crimes nessas regiões em situações reais. Para exercer qualquer tipo de crime NO INTERIOR DESSES LOCAIS, é necessária pre autorização administrativa. Porém, você é autorizado a cometer crimes nestes locais se a situação se estende de outro local até a área verde. Exemplo:
    * Adam Smith persegue Christopher Diro para lhe matar, só que a perseguição iniciou-se em Idlewood e foi até o departamento de polícia na Pershing Square. Adam pode matar Christopher, mas sofrerá as consequências de ter sido observado pelas câmeras de segurança.
 
-* Para este fim, são consideradas áreas seguras:
+* **Para este fim, são consideradas áreas seguras**
   * Spawn Civil (Unity Station e Aeroporto);
   * Los Santos Sheriff's Department - Willowfield, East Los Santos, Palomino Creek ou DIlimore;
   * Indústrias - Utilizadas em Geral, pelo Caminhoneiros, inclusive Navio;
-* Bancos;
+  * Bancos;
   * Pershing Square;
   * Hospitais;
   * Vice City;
   * Em Locais com restrição temporária, observados pela administração;
   * Oficinas;
+
 `Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos.`
+
 > Jogadores que de alguma forma estiverem quebrando as regras de roubo e golpe serão severamente punidos. As regras são ditadas não apenas para manter o controle da qualidade do roleplay, no caso das armas. Mas também a justiça de levar um valor considerável sem prejudicar o jogador assaltado em razão de limitações do servidor no caso de comprar carros, casas, propriedades e realizar transações, e também exageros interpretativos com a necessidade de sempre andar armado "até os dentes" para cometer ações simples e que em comparação com as consequências de ser preso com aquela arma, são fúteis.
 
 
@@ -308,9 +332,10 @@ Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meio
 * O uso de camhack (movimentação de câmera) é permitido para todos os jogadores para edição de screenshots, apenas. Todas as demais modificações que causam vantagem a jogadores, de qualquer natureza, são proibidos.
 
 * Desta forma, em razão da idade do jogo, a física do GTA San Andreas é muito limitada e surrealista para quem joga San Andreas Multiplayer. Muitas coisas que acontecem no GTA não são possíveis na vida real. Utilizar de pequenos "erros" da física do GTA SA é abusar de sua física para benefícios próprios ou de terceiros.
+
 `Punição: Para abusos da física do SAMP, a punição não será menor que 60 minutos e maior que 600 minutos. Para uso de modificações ilegais, o jogador será BANIDO e deverá comprovar via Ban Appeal que não houveram prejudicados.`
 
-* São Exemplos da quebra de Abuso da Física do Samp:
+* **São Exemplos da quebra de Abuso da Física do Samp**
   * Bunnyhopping — pular inúmeras vezes para chegar ao local mais rápido;
   * Tapping em motos/bicicletas — clicar inúmeras vezes na seta para cima dos condutores direitos do teclado para ter mais velocidade;
   * Chicken-Run — correr de um lado para o outro para não ser atingido por disparos e/ou facadas/golpes em geral;
