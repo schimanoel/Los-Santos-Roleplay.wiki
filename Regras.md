@@ -2,12 +2,22 @@
 
 # Sumário Regras
 
-* Regras de Contas
-  * [Senso Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-senso-comum)
-  * [Segurança da Conta](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-seguran%C3%A7a-da-conta)
-  * [Ban Evading](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-ban-evading)
-  * [Venda de Bens do Los Santos Roleplay](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#4-venda-de-bens-do-los-santos-roleplay)
-  * [Nomes Ilegais](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#5-nomes-ilegais)
+## Regras de Contas
+* [Senso Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-senso-comum)
+* [Segurança da Conta](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-seguran%C3%A7a-da-conta)
+* [Ban Evading](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-ban-evading)
+* [Venda de Bens do Los Santos Roleplay](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#4-venda-de-bens-do-los-santos-roleplay)
+* [Nomes Ilegais](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#5-nomes-ilegais)
+* [Transferência de Bens](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#6-transfer%C3%AAncia-de-bens)
+
+## Regras do Fórum
+* [Cortesia Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-cortesia-comum)
+* [Metagaming](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-metagaming)
+* [Não Modere Outros Jogadores](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-n%C3%A3o-modere-outros-jogadores)
+* [Tamanho da Assinatura](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#4-tamanho-da-assinatura)
+
+## Regras Discord
+* [Cortesia Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-cortesia-comum-1)
 
 
 ***
