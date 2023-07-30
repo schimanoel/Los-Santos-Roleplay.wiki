@@ -1,10 +1,11 @@
-# Regras de Contas 
+# Regras de Contas
 
 ### 1. Senso Comum
 * Você não pode auxiliar jogadores no questionário inicial, lhes concebendo as perguntas de resposta, isto é uma ofensa grave. Tentar camuflar sua real identidade (utilizando VPS, proxy, contas falsas e outros métodos/programas) é proibido em todas as nossas plataformas.
 Punição: Advertência verbal até banimento temporário, dependendo da gravidade.
 
 ### 2. Segurança da Conta
+
 * Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em TODAS as nossas plataformas.
 * Seu IP, sua conta e suas informações pessoais são de TOTAL RESPONSABILIDADE sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houve algo com a sua conta e algum jogador a invadiu, arque com as consequências.
 Punição: Banimento temporário ou permanente, dependendo da gravidade.
@@ -30,6 +31,8 @@ Punição: Inabilitação da conta.
 * No Los Santos Roleplay é estritamente proibido a transferência de bens para outras contas sem permissão administrativa. Para que você transfira seus bens para outra conta, é necessário que você tenha uma autorização expressa de um Lead Admin ou de um Management.
 Punição: Banimento temporário ou permanente da conta dependendo da gravidade & remoção dos bens, sem direito à ressarcimento.
 
+***
+
 # Regras do Fórum
 
 ### 1. Cortesia Comum
@@ -50,6 +53,8 @@ Punição: Advertência no fórum até banimento temporário, dependendo da grav
 ### 4. Tamanho da assinatura
 * A sua assinatura não pode passar de 250px de altura. Mantenha ela nestes padrões para evitar poluição visual no fórum do LS-RP.
 Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.
+
+***
 
 # Regras Discord
 
@@ -86,15 +91,16 @@ Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário fic
 
 ### 6. Divulgação de outros servidores
 * Você não pode divulgar outros servidores em nosso discord, isso inclui também videos de youtube que divulgam diretamente outros servidores.
-Todos são livres de produzir conteúdo para o servidor que bem entender, mas não o podem divulgar diretamente em nosso discord sem autorização prévia de um administrador.
-Os itens abaixo estão incluídos também para o Mass DM dos membros da nossa comunidade, ou seja, se alguém enviar o discord ou link de outro servidor no privado de vários membros da nossa comunidade estará quebrando a regra.
+* Todos são livres de produzir conteúdo para o servidor que bem entender, mas não o podem divulgar diretamente em nosso discord sem autorização prévia de um administrador.
+* Os itens abaixo estão incluídos também para o Mass DM dos membros da nossa comunidade, ou seja, se alguém enviar o discord ou link de outro servidor no privado de vários membros da nossa comunidade estará quebrando a regra.
 Isso inclui:
-Discords de outros servidores.
-Discords de facções ou empresas de outros servidores.
-Links que ligam diretamente a outro servidor principalmente da mesma temática.
-Videos de outros servidores.
-Imagens que mostram diretamente outro servidor.
-Punição: Banimento permanente.
+  * Discords de outros servidores.
+  * Discords de facções ou empresas de outros servidores.
+  * Links que ligam diretamente a outro servidor principalmente da mesma temática.
+  * Videos de outros servidores.
+  * Imagens que mostram diretamente outro servidor.
+
+***
 
 # Regras de Casas
 
