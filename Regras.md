@@ -18,6 +18,23 @@
 
 ## Regras Discord
 * [Cortesia Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-cortesia-comum-1)
+* [Metagaming](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-metagaming-1)
+* [Uso Indevido dos Canais](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-uso-indevido-dos-canais)
+* [Respeite Todos os Usuários](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#5-respeite-todos-os-usu%C3%A1rios)
+* [Divulgação de Outros Servidores](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#6-divulga%C3%A7%C3%A3o-de-outros-servidores)
+
+## Regras de Casas
+* [Quantidade de Casas](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-quantidade-de-casas)
+* [Ausência](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-aus%C3%AAncia)
+* [Abuso de Itens do Furniture](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-abuso-de-itens-do-furniture)
+* [Proprietário de Complexo](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#4-propriet%C3%A1rio-de-complexo)
+
+## Regras do Jogo
+* [Atuações das Equipes Administrativas](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#0-atua%C3%A7%C3%A3o-das-esquipes-administrativas)
+* [Respeito ao Ambiente Administrativo](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-respeito-ao-ambiente-administrativo)
+* [Interpretação de Personagem](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#2-interpreta%C3%A7%C3%A3o-de-personagem)
+* [Roleplay's Sensíveis e Proibidos](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#3-roleplays-sens%C3%ADveis-e-proibidos)
+* [Abuso de Física e Modificações Ilegais](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#4-abuso-de-f%C3%ADsica-e-modifica%C3%A7%C3%B5es-ilegais)
 
 
 ***
