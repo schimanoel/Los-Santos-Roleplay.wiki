@@ -55,7 +55,7 @@
 
 ### 3. Ban Evading
 * Você **NÃO** pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. 
-  * Exemplos:
+  * **Exemplos:**
     * João é banido do servidor. Ele cria outra UCP para se logar novamente.
     * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta.
 
@@ -63,7 +63,7 @@
 
 ### 4. Venda de Bens do Los Santos Roleplay
 * Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. 
-  * Exemplos:
+  * **Exemplos:**
     * Vender modificações do GTA por dinheiro IC.
     * Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
     * Comprar donate e vender para outro player por dinheiro in-game.
@@ -98,7 +98,7 @@
 
 ### 3. Não modere outros jogadores
 * Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador.
-  * Exemplos:
+  * **Exemplos:**
     * Não poste aqui, você vai ser banido!
     * Para de flamme no meu tópico, você vai ser advertido!
 
@@ -120,7 +120,7 @@
 
 ### 2. Metagaming
 * O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming.
-  * Exemplos:
+  * **Exemplos:**
     * Alguém quer comprar o meu Squallo?
     * Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
 
