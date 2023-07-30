@@ -91,6 +91,7 @@ Comprar donate e vender para outro player por dinheiro in-game.
 
 * As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum
 In character.
+
 `Punição: Banimento temporário ou permanente, no fórum e in-game, dependendo da gravidade.`
 
 
