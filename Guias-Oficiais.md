@@ -22,9 +22,9 @@ Se você leu até aqui e entendeu **TUDO**, ótimo! Você ao menos sabe como é 
   * Como e quem ele é;
   * Quais são as características pessoais dele;
   * Quais são as vontades dele, como ele é e como ele andará em Los Santos
-  * Você basicamente recita o passado dele. O futuro quem irá escrever é você em nosso servidor!
+  * Você basicamente recita o passado dele.
 
-* 2. Como eu jogo?
+### 2. Como eu jogo?
   * Agora, você precisa passar no **User Control Panel** (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
 
 ## Como jogar
