@@ -42,41 +42,41 @@
 # Regras de Contas
 
 ### 1. Senso Comum
-* Você não pode auxiliar jogadores no questionário inicial, lhes concebendo as perguntas de resposta, isto é uma ofensa grave. Tentar camuflar sua real identidade (utilizando VPS, proxy, contas falsas e outros métodos/programas) é proibido em todas as nossas plataformas.
+Você não pode auxiliar jogadores no questionário inicial, lhes concebendo as perguntas de resposta, isto é uma ofensa grave. Tentar camuflar sua real identidade (utilizando VPS, proxy, contas falsas e outros métodos/programas) é proibido em todas as nossas plataformas.
 
 `Punição: Advertência verbal até banimento temporário, dependendo da gravidade.`
 
 ### 2. Segurança da Conta
 
-* Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em **TODAS** as nossas plataformas.
-* Seu IP, sua conta e suas informações pessoais são de **TOTAL RESPONSABILIDADE** sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houver algo com a sua conta e algum jogador a invadiu, arque com as consequências.
+Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em **TODAS** as nossas plataformas.
+Seu IP, sua conta e suas informações pessoais são de **TOTAL RESPONSABILIDADE** sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houver algo com a sua conta e algum jogador a invadiu, arque com as consequências.
 
 `Punição: Banimento temporário ou permanente.`
 
 ### 3. Ban Evading
-* Você **NÃO** pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. 
-  * **Exemplos:**
-    * João é banido do servidor. Ele cria outra UCP para se logar novamente.
-    * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta.
+Você **NÃO** pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo.
+* **Exemplos:**
+  * João é banido do servidor. Ele cria outra UCP para se logar novamente.
+  * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta.
 
 `Punição: Advertência até banimento temporário e remoção da assinatura.`
 
 ### 4. Venda de Bens do Los Santos Roleplay
-* Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. 
-  * **Exemplos:**
-    * Vender modificações do GTA por dinheiro IC.
-    * Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
-    * Comprar donate e vender para outro player por dinheiro in-game.
+Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. 
+* **Exemplos:**
+  * Vender modificações do GTA por dinheiro IC.
+  * Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
+  * Comprar donate e vender para outro player por dinheiro in-game.
 
 `Punição: Banimento temporário ou banimento permanente.`
 
 ### 5. Nomes Ilegais
-* É estritamente proibido o uso de nome de pessoas famosas no jogo, ou nomes que insinuem alguma brincadeira (como Cuca Beludo & outros).
+É estritamente proibido o uso de nome de pessoas famosas no jogo, ou nomes que insinuem alguma brincadeira (como Cuca Beludo & outros).
 
 `Punição: Suspensão da conta.`
 
 ### 6. Transferência de Bens
-* No Los Santos Roleplay é estritamente proibido a transferência de bens para outras contas sem permissão administrativa. Para que você transfira seus bens para outra conta, é necessário que você tenha uma autorização expressa de um Lead Admin ou de um Management.
+No Los Santos Roleplay é estritamente proibido a transferência de bens para outras contas sem permissão administrativa. Para que você transfira seus bens para outra conta, é necessário que você tenha uma autorização expressa de um Lead Admin ou de um Management.
 
 `Punição: Banimento temporário ou permanente da conta dependendo da gravidade & remoção dos bens, sem direito à ressarcimento.`
 
@@ -85,27 +85,26 @@
 # Regras do Fórum
 
 ### 1. Cortesia Comum
-* No fórum do Los Santos Roleplay, você não está autorizado a trollar ou denegrir a imagem de alguém. Você não pode praticar racismo, homofobia ou bullying. Toda atitude que você tomar contra algum jogador cujo objetivo seja denegrir sua imagem ou inferiorizar este, será caracterizado como quebra da regra de cortesia comum. Conteúdos pornográficos ou impróprios em geral também não são aceitos em nosso fórum.
+No fórum do Los Santos Roleplay, você não está autorizado a trollar ou denegrir a imagem de alguém. Você não pode praticar racismo, homofobia ou bullying. Toda atitude que você tomar contra algum jogador cujo objetivo seja denegrir sua imagem ou inferiorizar este, será caracterizado como quebra da regra de cortesia comum. Conteúdos pornográficos ou impróprios em geral também não são aceitos em nosso fórum.
 
 `Punição: Advertência no fórum até banimento permanente, dependendo da gravidade.`
 
 ### 2. Metagaming
-
-* As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum In character.
+As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum In character.
 
 `Punição: Banimento temporário ou permanente, no fórum e in-game, dependendo da gravidade.`
 
 
 ### 3. Não modere outros jogadores
-* Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador.
-  * **Exemplos:**
-    * Não poste aqui, você vai ser banido!
-    * Para de flamme no meu tópico, você vai ser advertido!
+Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador.
+* **Exemplos:**
+  * Não poste aqui, você vai ser banido!
+  * Para de flamme no meu tópico, você vai ser advertido!
 
 `Punição: Advertência no fórum até banimento temporário, dependendo da gravidade.`
 
 ### 4. Tamanho da assinatura
-* A sua assinatura não pode passar de 250px de altura. Mantenha ela nestes padrões para evitar poluição visual no fórum do LS-RP.
+A sua assinatura não pode passar de 250px de altura. Mantenha ela nestes padrões para evitar poluição visual no fórum do LS-RP.
 
 `Punição: Advertência até banimento temporário e remoção da assinatura.`
 
@@ -114,31 +113,31 @@
 # Regras Discord
 
 ### 1. Cortesia Comum
-* Siga as regras do servidor, elas podem ser encontradas. Sem assédio, intimidação ou trolling - isso inclui o racismo, discriminação, homofobia, discussões religiosas, a ponto de causar incômodo a terceiros e etc. Não floodar, spammar ou anunciar. Não se passar por outros jogadores (especialmente membros da equipe), alterando o apelido e/ou nickname. Nenhuma postagem de vídeos ou imagens grotescas. Nenhuma discussão ou divulgação de material protegido por direitos autorais, como jogos e filmes.
+Siga as regras do servidor, elas podem ser encontradas. Sem assédio, intimidação ou trolling - isso inclui o racismo, discriminação, homofobia, discussões religiosas, a ponto de causar incômodo a terceiros e etc. Não floodar, spammar ou anunciar. Não se passar por outros jogadores (especialmente membros da equipe), alterando o apelido e/ou nickname. Nenhuma postagem de vídeos ou imagens grotescas. Nenhuma discussão ou divulgação de material protegido por direitos autorais, como jogos e filmes.
 
 `Punição: Banimento temporário ou permanente.`
 
 ### 2. Metagaming
-* O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming.
-  * **Exemplos:**
-    * Alguém quer comprar o meu Squallo?
-    * Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
+O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming.
+* **Exemplos:**
+  * Alguém quer comprar o meu Squallo?
+  * Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
 
 `Punição: Banimento temporário ou permanente, no discord e in-game.`
 
 ### 3. Uso indevido dos canais
-* É expressamente proibido a utilização errônea dos canais de chat do servidor. Cada canal tem sua funcionalidade.
+É expressamente proibido a utilização errônea dos canais de chat do servidor. Cada canal tem sua funcionalidade.
 
 `Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 4. Nenhum conteúdo inapropriado
-* Você não tem permissão para enviar links para conteúdo pornográfico ou inapropriado no chat público do Discord oficial do servidor.
+Você não tem permissão para enviar links para conteúdo pornográfico ou inapropriado no chat público do Discord oficial do servidor.
 Temos muitos jogadores menores de idade em nossa comunidade e, embora a maioria deles não se importe com a publicação dos links, você ainda precisa se lembrar de que alguém pode se sentir perturbado ou simplesmente ter problemas clicando no link com os pais assistindo.
 
 `Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 5. Respeite todos os usuários
-* Você deve respeitar todos os usuários do Discord oficial do servidor o tempo todo.
+Você deve respeitar todos os usuários do Discord oficial do servidor o tempo todo.
 Nosso objetivo é manter a comunidade em um local agradável e, para que possamos fazê-lo, algumas regras básicas precisam ser implementadas.
 
 * **Isso inclui**
@@ -152,9 +151,9 @@ Nosso objetivo é manter a comunidade em um local agradável e, para que possamo
 `Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
 ### 6. Divulgação de outros servidores
-* Você não pode divulgar outros servidores em nosso discord, isso inclui também videos de youtube que divulgam diretamente outros servidores.
-* Todos são livres de produzir conteúdo para o servidor que bem entender, mas não o podem divulgar diretamente em nosso discord sem autorização prévia de um administrador.
-* Os itens abaixo estão incluídos também para o Mass DM dos membros da nossa comunidade, ou seja, se alguém enviar o discord ou link de outro servidor no privado de vários membros da nossa comunidade estará quebrando a regra.
+Você não pode divulgar outros servidores em nosso discord, isso inclui também videos de youtube que divulgam diretamente outros servidores.
+Todos são livres de produzir conteúdo para o servidor que bem entender, mas não o podem divulgar diretamente em nosso discord sem autorização prévia de um administrador.
+Os itens abaixo estão incluídos também para o Mass DM dos membros da nossa comunidade, ou seja, se alguém enviar o discord ou link de outro servidor no privado de vários membros da nossa comunidade estará quebrando a regra.
 
 * **Isso inclui**
   * Discords de outros servidores.
@@ -168,29 +167,29 @@ Nosso objetivo é manter a comunidade em um local agradável e, para que possamo
 # Regras de Casas
 
 ### 1. Quantidade de Casas
-* Você tem permissão para ter um máximo de 4 casas apartamentos por personagem ativo. Se você for encontrado com mais, eles serão vendidos por admin e você não receberá um reembolso. Se você deseja possuir mais de 4, então você deve pedir permissão ao head of properties. Complexos de apartamentos não se enquadram nessa limitação.
+Você tem permissão para ter um máximo de 4 casas apartamentos por personagem ativo. Se você for encontrado com mais, eles serão vendidos por admin e você não receberá um reembolso. Se você deseja possuir mais de 4, então você deve pedir permissão ao head of properties. Complexos de apartamentos não se enquadram nessa limitação.
 
 ### 2. Ausência
-* Embora entendamos que a maior parte do tempo a ausência do jogo é inevitável e fora do controle de qualquer pessoa, temos um conjunto de regras que devem ser seguidas se você deseja manter uma casa/apartamento enquanto você tem que deixar o jogo ou servidor para qualquer coisa durante um período de 2 semanas. Se não houver aviso, a propriedade será removida de você - nenhum reembolso será concedido. Se você ficar inativo por um longo período de tempo, é altamente recomendável ter sua propriedade transferida para um indivíduo de confiança que possa mantê-la durante o período de inatividade.
-  * **Membros normais:** Casas / apartamentos serão removidos após 14 dias (2 semanas) de inatividade.
-  * **Membros Premium:** Casas / apartamentos serão removidos após 21 dias (3 semanas) de inatividade.
-  * **Membros banidos:** Casas / apartamentos serão removidos após a proibição ser emitida.
+Embora entendamos que a maior parte do tempo a ausência do jogo é inevitável e fora do controle de qualquer pessoa, temos um conjunto de regras que devem ser seguidas se você deseja manter uma casa/apartamento enquanto você tem que deixar o jogo ou servidor para qualquer coisa durante um período de 2 semanas. Se não houver aviso, a propriedade será removida de você - nenhum reembolso será concedido. Se você ficar inativo por um longo período de tempo, é altamente recomendável ter sua propriedade transferida para um indivíduo de confiança que possa mantê-la durante o período de inatividade.
+* **Membros normais:** Casas / apartamentos serão removidos após 14 dias (2 semanas) de inatividade.
+* **Membros Premium:** Casas / apartamentos serão removidos após 21 dias (3 semanas) de inatividade.
+* **Membros banidos:** Casas / apartamentos serão removidos após a proibição ser emitida.
 
 > Se a proibição for para evasão e for incorreta, a propriedade pode ser devolvida.
 Fazer o login de vez em quando para evitar que sua propriedade seja vendida por um administrador é uma violação direta das regras e resultará em uma punição junto com remoção da propriedade. Nenhum reembolso é dado. Por favor, contate o Head of Properties diretamente através de um fórum PM se você quiser discutir sua situação e obter um período de inatividade prolongado temporário.
 
 ### 3. Abuso de Itens do Furniture
-* É contra as regras estender-se do interior original de uma propriedade para outros worlds/locais vazios usando furniture. Você deve ficar na forma original do interior e evitar estender-se para o exterior. Embora você possa ter quartos que seriam mais difíceis de localizar do que outros, ter salas secretas que só podem ser acessadas ao caminhar por objetos invisíveis, como paredes e estantes, é estritamente proibido.
+É contra as regras estender-se do interior original de uma propriedade para outros worlds/locais vazios usando furniture. Você deve ficar na forma original do interior e evitar estender-se para o exterior. Embora você possa ter quartos que seriam mais difíceis de localizar do que outros, ter salas secretas que só podem ser acessadas ao caminhar por objetos invisíveis, como paredes e estantes, é estritamente proibido.
 Quando alguém está na propriedade, deve ser interpretando se existe uma porta escondida e se seria ou não visível - portas escondidas são fáceis de detectar por causa das lacunas entre elas e as paredes. Abuso do /furniture para se estender fora da forma original do seu interior resultará em todos os seus móveis sendo removidos sem reembolso. Ofensas repetidas resultarão na venda da casa/apartamento. O mesmo se aplica a pessoas que abusam do roteiro de mobília para criar salas secretas que sejam inadequadas e irrealistas.
 
 ### 4. Proprietário de Complexo
-* Possuir um complexo no servidor dá a você a autoridade para gerenciar e essencialmente visualizar todos os apartamentos dentro de seu prédio. Às vezes, isso pode incluir até 25 apartamentos em alguns complexos específicos. Com isso, exigimos que você siga um conjunto de regras que se aplicam ao seu complexo e pessoa.
-  * Se você possui um complexo de apartamentos, você precisa ter um tópico detalhado na área de classificados de apartamentos.
-  * Todos os complexos devem ser mantidos OOCly. Isso inclui fazer suas próprias verificações de atividade e lidar com solicitações regularmente.
-  * Todos os despejos de apartamentos devem ser mostrados e aprovados pelo head of properties antes que o despejo vá em frente. O motivo do despejo deve ser legítimo e violar suas regras de complexo. Alguém que encontre e compre um apartamento sem sua permissão NÃO é um motivo válido para despejo.
-  * Todos os apartamentos precisam estar acessíveis para todos os inquilinos. Não deve existir nenhuma obstrução ou algo que bloqueie a passagem na saída e entrada de inquilinos ou não-inquilinos para os apartamentos.
-  * Ganhar uma quantia externa de ganho monetário de seus inquilinos atuais agora não é permitido. Isso inclui, por meio de aluguel, pagamentos recorrentes, hipotecas, cortes de manutenção e outros. Você tem permissão para lucrar com a venda de seus apartamentos para os usuários, mas não com os gastos do apartamento.
-  * Quebrar ou manipular essas regras pode resultar em um bloqueio temporário no seu complexo. A continuação das violações de regras resultará na venda do seu complexo ou na punição administrativa.
+Possuir um complexo no servidor dá a você a autoridade para gerenciar e essencialmente visualizar todos os apartamentos dentro de seu prédio. Às vezes, isso pode incluir até 25 apartamentos em alguns complexos específicos. Com isso, exigimos que você siga um conjunto de regras que se aplicam ao seu complexo e pessoa.
+* Se você possui um complexo de apartamentos, você precisa ter um tópico detalhado na área de classificados de apartamentos.
+* Todos os complexos devem ser mantidos OOCly. Isso inclui fazer suas próprias verificações de atividade e lidar com solicitações regularmente.
+* Todos os despejos de apartamentos devem ser mostrados e aprovados pelo head of properties antes que o despejo vá em frente. O motivo do despejo deve ser legítimo e violar suas regras de complexo. Alguém que encontre e compre um apartamento sem sua permissão NÃO é um motivo válido para despejo.
+* Todos os apartamentos precisam estar acessíveis para todos os inquilinos. Não deve existir nenhuma obstrução ou algo que bloqueie a passagem na saída e entrada de inquilinos ou não-inquilinos para os apartamentos.
+* Ganhar uma quantia externa de ganho monetário de seus inquilinos atuais agora não é permitido. Isso inclui, por meio de aluguel, pagamentos recorrentes, hipotecas, cortes de manutenção e outros. Você tem permissão para lucrar com a venda de seus apartamentos para os usuários, mas não com os gastos do apartamento.
+* Quebrar ou manipular essas regras pode resultar em um bloqueio temporário no seu complexo. A continuação das violações de regras resultará na venda do seu complexo ou na punição administrativa.
 
 ***
 
@@ -202,11 +201,11 @@ Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou po
 
 
 ### 0. Atuação das Esquipes Administrativas
-* A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
+A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
 
-* Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
+Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
 
-* Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
+Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
 Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser respeitada imediatamente, e criticada posteriormente se for o caso em seu discord ou discord público do servidor.
 
 * **Se encontram nas prerrogativas do administrador**
@@ -219,13 +218,13 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
 
 `Punição: O Desrespeito a função administrativa ou a inviolabilidade do administrador é punível com não menos que 60 minutos e não mais do que 300 minutos.`
   
-* Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
+Atentados contra a ordem e estabilidade administrativa são faltas graves, independentes de que lado ocorram. Jogadores e a administradores podem e devem ser rigorosamente punidos quando suas ações indicarem uma revolta e excesso injustificado sobre um grupo determinados de jogadores ou administradores.
 
-* Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
+Todas e quaisquer reclamações devem ser enviadas diretamente para a Management através da área correta, podendo críticas serem realizadas de maneira respeitosa e fundada nos canais abertos do servidor.
 
 
 ### 1. Respeito ao Ambiente Administrativo
-* Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, **QUEBRAR INTENCIONALMENTE AS REGRAS** com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
+Todos jogam no servidor para se divertir e devem desta forma corresponder as expectativas de diversão de outros jogadores. A sua diversão deve parar uma vez que interfira diretamente na diversão de outro jogador. Dito isso, é necessário que a comunidade respeite não apenas a ela mesma, como também a outros jogadores e modos de roleplay, e como fazer isso? Simples. Seguir as regras e tratar respeitosamente toda a equipe administrativa e do servidor. Neste caso, **QUEBRAR INTENCIONALMENTE AS REGRAS** com o objetivo de prejudicar outros jogadores também pode ser considerado como uma falta de cortesia e respeito.
 
 * **São maneiras de desrespeitar o jogador e o roleplay exercido**
   * Desconectar-se do jogo em meio à um roleplay e/ou desconectar sua internet para forjar uma desconexão;
@@ -234,10 +233,10 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
   * Floodar o comando de comunicação out of character (/b) no calor do momento.
   * Os jogadores devem interpretar em nosso servidor 100% do tempo, podendo apenas esquivar-se do IC com autorização expressa de um membro da administração, o que isso significa? Todas as ações IC serão levadas IC caso não reste comprovada quebra de regras ou denúncias. Um jogador não é autorizado a decidir por conta própria o que será interpretado ou não, sendo a única exceção as regras de roleplays sensíveis, que podem ser pausadas caso entrem na categoria de **"Roleplay's Proibidos"**.
 
-* Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat.
-  * Exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
+Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat.
+* Exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
 
-* Em nosso servidor, interpretamos Los Santos, que fica no estado fictício de San Andreas (Los Angeles e Califória respectivamente). San Andreas tem economia, leis, constituição e estrutura própria, se assimilando na vida real mas com diferenças que podem ser ocasionadas tanto por inviabilidade de trazer aspectos para o roleplay, ou alterações que aconteceram devido a algum acontecimento IG. Todos os acontecimentos da história do servidor podem ser considerados para fins interpretativos e terem ações que inclusive não acontecem na Califórnia, e sim em outros Estados, desde que respeitados os devidos processos legais, como uma criação de lei, a criação de uma força tarefa, entre outros.
+Em nosso servidor, interpretamos Los Santos, que fica no estado fictício de San Andreas (Los Angeles e Califória respectivamente). San Andreas tem economia, leis, constituição e estrutura própria, se assimilando na vida real mas com diferenças que podem ser ocasionadas tanto por inviabilidade de trazer aspectos para o roleplay, ou alterações que aconteceram devido a algum acontecimento IG. Todos os acontecimentos da história do servidor podem ser considerados para fins interpretativos e terem ações que inclusive não acontecem na Califórnia, e sim em outros Estados, desde que respeitados os devidos processos legais, como uma criação de lei, a criação de uma força tarefa, entre outros.
 
 `Punição: Desrespeitos a jogadores, se negar a executar roleplays e outras quebras desta regra são puníveis com não menos que 120 minutos, não mais que 900 minutos. Xingamentos a jogadores ou administradores, de qualquer natureza, resultará em banimento da conta.`
 
@@ -255,74 +254,74 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
 
 
 ### 2. Interpretação de Personagem
-* O personagem é o bem mais valioso de todo interpretador, então deve ser interpretado de maneira coesa e correta. Você não pode elaborar uma história do personagem e fugir do seguimento elaborado, bem como, não pode criar seu personagem 'pronto' para a vida.
+O personagem é o bem mais valioso de todo interpretador, então deve ser interpretado de maneira coesa e correta. Você não pode elaborar uma história do personagem e fugir do seguimento elaborado, bem como, não pode criar seu personagem 'pronto' para a vida.
 Desenvolva seu personagem com base em sua história, suas características, faça o desenvolvimento do personagem e crie, de forma literal, uma personalidade única que possa justificar as ações do seu personagem. Seu desenvolvimento não pode fugir dos padrões da realidade, como um criminoso de rua que milagrosamente se torna milionário, ou um estelionatário que se torna um policial, isto também vale para criminosos que ligam para a polícia para denunciar algum crime fútil.
 
-* Entre todas as interpretações necessárias, você precisa compreender as capacidades de seu personagem, a realidade física, emocional, a motivação, inspiração, e todos outros aspectos humanos que tanto impactam no roleplay. Seu personagem deve sentir medo, dor, preocupação, receio, mas também pode sentir coragem, covardia, tudo vai depender do desenvolvimento que prega desde o início da vida desse personagem nesse servidor.
+Entre todas as interpretações necessárias, você precisa compreender as capacidades de seu personagem, a realidade física, emocional, a motivação, inspiração, e todos outros aspectos humanos que tanto impactam no roleplay. Seu personagem deve sentir medo, dor, preocupação, receio, mas também pode sentir coragem, covardia, tudo vai depender do desenvolvimento que prega desde o início da vida desse personagem nesse servidor.
 
-* Isso impacta não apenas o que seu personagem sofre, mas também no que executa. Um dos exemplos é a coerência em utilizar um armamento de assalto (m4, rifle, sniper, ak47, entre outros) para roubar um pedestre na rua ou para roubar um carro. Seu personagem nem no auge das drogas usaria um armamento desse calibre para executar um assalto, ou arriscaria ser preso/morto/investigado por usar algo que poderia ser executado por uma arma curta. Em adicional, para garantir a coerência do roleplay, estão proibidos o uso de rifle e sniper para roleplays fúteis.
-  * O uso de: Rifles e Snipers só serão possíveis nas seguintes situações:
-  * Resgate de criminosos da liderança de uma facção que estão na custódia da polícia.
-  * Greenlight, distúrbios, tumultos, previamente autorizados pela Faction Management.
-  * Atentados e guerras de facções previamente autorizados pela Faction Management.
-  * Transporte de altas quantidades de mercadoria (+1k de Drogas ou 10 Armas) de um ponto a outro, desde que avisados a administração via /assistencia previamente (Um administrador precisa acompanhar). - O Roleplay deve coincidir com a capacidade interpretativa de uma facção.
-  * Além de que, essa regra é totalmente subjetiva, e qualquer jogador poderá ser denunciado por acometer ações sem senso algum ou que seu desenvolvimento tenha sido feito de maneira inadequada. Esses exemplos podem ser transcrevidos de milhões de maneiras, como cometer um crime na frente de uma estação de polícia ou também matar jogadores por motivo fútil.
+Isso impacta não apenas o que seu personagem sofre, mas também no que executa. Um dos exemplos é a coerência em utilizar um armamento de assalto (m4, rifle, sniper, ak47, entre outros) para roubar um pedestre na rua ou para roubar um carro. Seu personagem nem no auge das drogas usaria um armamento desse calibre para executar um assalto, ou arriscaria ser preso/morto/investigado por usar algo que poderia ser executado por uma arma curta. Em adicional, para garantir a coerência do roleplay, estão proibidos o uso de rifle e sniper para roleplays fúteis.
+* O uso de: Rifles e Snipers só serão possíveis nas seguintes situações:
+* Resgate de criminosos da liderança de uma facção que estão na custódia da polícia.
+* Greenlight, distúrbios, tumultos, previamente autorizados pela Faction Management.
+* Atentados e guerras de facções previamente autorizados pela Faction Management.
+* Transporte de altas quantidades de mercadoria (+1k de Drogas ou 10 Armas) de um ponto a outro, desde que avisados a administração via /assistencia previamente (Um administrador precisa acompanhar). - O Roleplay deve coincidir com a capacidade interpretativa de uma facção.
+* Além de que, essa regra é totalmente subjetiva, e qualquer jogador poderá ser denunciado por acometer ações sem senso algum ou que seu desenvolvimento tenha sido feito de maneira inadequada. Esses exemplos podem ser transcrevidos de milhões de maneiras, como cometer um crime na frente de uma estação de polícia ou também matar jogadores por motivo fútil.
 
-* **Outras quebras de regras comuns que afetam em relação ao desenvolvimento de seu personagem são**
-  * **2.1 Metagame:** Metagame é a confusão de canais. O conceito de metagaming se baseia no uso de informações OOC (Out of Character) em situações IC (In Character), para benefício próprio ou não. Seus comandos interpretativos (/me e /do) não devem conter nada que os outros não consigam ver, tocar, escutar ou interagir.
+### Outras quebras de regras comuns que afetam em relação ao desenvolvimento de seu personagem são.
+* **2.1 Metagame:** Metagame é a confusão de canais. O conceito de metagaming se baseia no uso de informações OOC (Out of Character) em situações IC (In Character), para benefício próprio ou não. Seus comandos interpretativos (/me e /do) não devem conter nada que os outros não consigam ver, tocar, escutar ou interagir.
 Os jogadores devem diferenciar o que descobrem IC do que descobrem OOC. Isso é válido para todos os motivos existentes, seja para assaltos, assassinatos, prisões e investigações. TODAS as etapas dos roleplays devem ser executadas, incluindo ouvir testemunhas, ligar para determinado jogador, mandar cartas ou e-mails, entre outros.
 
-  * **2.2 Powegame:** O conceito de powergaming é definido por realizar atos surrealistas; forçar um roleplay sobre determinado jogador; interpretar algo limitado pelo script; interpretar coisas que sequer aconteceram/não existem para benefício próprio. Muitos desses powergames são realizados normalmente pela ausência de física apropriada no samp ou também por /me's que não propõe ao outro jogador chance de defesa, obrigando-o a seguir o que você e seu personagem determinarem.
+* **2.2 Powegame:** O conceito de powergaming é definido por realizar atos surrealistas; forçar um roleplay sobre determinado jogador; interpretar algo limitado pelo script; interpretar coisas que sequer aconteceram/não existem para benefício próprio. Muitos desses powergames são realizados normalmente pela ausência de física apropriada no samp ou também por /me's que não propõe ao outro jogador chance de defesa, obrigando-o a seguir o que você e seu personagem determinarem.
 
-  * **2.3 Non Fear:** A ausência de medo é também um método de descaracterizar um bom desenvolvimento de personagem. Seu personagem pode não ter medo de ser reconhecido, não ter medo de ser machucado, mas a não ser que um roleplay estritamente longo e planejado o defina assim, seu personagem não pode não ter medo de ser morto. Esse roleplay ao menos deve ser comprovado em tópico de história de personagem e desenvolvimento recorrente.
+* **2.3 Non Fear:** A ausência de medo é também um método de descaracterizar um bom desenvolvimento de personagem. Seu personagem pode não ter medo de ser reconhecido, não ter medo de ser machucado, mas a não ser que um roleplay estritamente longo e planejado o defina assim, seu personagem não pode não ter medo de ser morto. Esse roleplay ao menos deve ser comprovado em tópico de história de personagem e desenvolvimento recorrente.
 Essa regra vale para todos os lados. Sejam federais, membros do governo, policiais, criminosos, mafiosos ou civis, e sua aplicação é meramente interpretativa.
 
-  * 2.4 Ausência de Coerência no Desenvolvimento:Assim como explicado acima, seu personagem precisa ter uma linha de interpretação. Você não pode interpretar ele de maneira pífia, superficial e momentânea. O Desenvolvimento deve conter todos os aspectos de sua vida desde a adolescência e seus impactos para o futuro.
+* **2.4 Ausência de Coerência no Desenvolvimento:** Assim como explicado acima, seu personagem precisa ter uma linha de interpretação. Você não pode interpretar ele de maneira pífia, superficial e momentânea. O Desenvolvimento deve conter todos os aspectos de sua vida desde a adolescência e seus impactos para o futuro.
 
-  * 2.5 Deathmatch:Deathmatching/DM é caracterizado como matar outros jogadores sem qualquer motivo aparente ou com motivos insuficientes/fúteis. Isso também inclui revenge kill, que é quando você é morto por determinado jogador e volta para lhe matar. Quando algum personagem morre para outro, ele esquece as circunstâncias de sua morte, quem lhe matou e toda sua relação com aquele personagem.
+* **2.5 Deathmatch:** Deathmatching/DM é caracterizado como matar outros jogadores sem qualquer motivo aparente ou com motivos insuficientes/fúteis. Isso também inclui revenge kill, que é quando você é morto por determinado jogador e volta para lhe matar. Quando algum personagem morre para outro, ele esquece as circunstâncias de sua morte, quem lhe matou e toda sua relação com aquele personagem.
 Se você sofrer dano e for salvo pela LAFD enquanto estiver brutalmente ferido, você pode interpretar o roleplay e interpretar que foi salvo. Se você for certificado como morto, você não é autorizado a interpretar vida e, consequentemente, não é autorizado a interpretar o que se passou com seu personagem. Se você não sabe porque foi morto por outro jogador, você precisa perguntar. Se você mata alguém no servidor é obrigação sua apresentar o motivo. Você não precisa mostrar as provas que o levaram a assassinar o jogador.
 
 `Punição: Para todas as infrações, a punição não será menor que 60 minutos e maior que 600 minutos. Para jogadores com quebra grave na linha de desenvolvimento, seu personagem será morto permanentemente.`
 
-* **São Exemplos da quebra de regra de Metageming**
-  * Você lê a TAG de Ernald Hudson em cima de sua cabeça durante o assalto, e ao ligar para a polícia fala que foi roubado por Ernald Hudson sem nem o conhecer previamente In Game, nem saber seu nome.
+### São Exemplos da quebra de regra de Metageming
+* Você lê a TAG de Ernald Hudson em cima de sua cabeça durante o assalto, e ao ligar para a polícia fala que foi roubado por Ernald Hudson sem nem o conhecer previamente In Game, nem saber seu nome.
 Paul Johnson diz para Adam Smith que está sendo roubado por um jogador por meios OOC, como o /pm. Adam Smith vai até o local onde Johnson está e mata o assaltante;
 
-* **São Exemplos da quebra de regra de Powergame**
-  * Usar um /me indicando que bateu em determinado jogador e ele saiu voando;
-  * Pular muros altos com armas longas em mão sem executar nenhuma ação;
-  * Ser imobilizado, seja com taser ou beanbag, levantar e sair correndo;
-  * Algemar ou amarrar seu jogador sem antes aguardar se houve reação;
-  * Tentar bater/imobilizar um jogador usando sua força física, sem antes aguardar se houve reação;
-  * Interpretar não estar com um item que o sistema acusa estar com você;
-  * Carregar armamentos grandes (guardados) pela física do SAMP;
-  * Forçar um roleplay de morte enquanto o sistema não alegar o mesmo (sem considerar finalizações propositais com soco/similar);
-  * Dirigir com uma arma longa em mãos (considera-se arma longa qualquer arma que deve ter roleplay para ser scrollada). Para a polícia, o motorista deve transportar sua arma no Gunrack e a retirar no momento do uso. Para o criminoso, o armamento deve ser levado no porta malas ou entregue a um outro passageiro no carro. Roleplays de deixar o armamento entre a perna não serão aceitos, por limitação do SAMP, e o jogador poderá ser punido.
-  * Você não pode recuperar sua vida mediante um combate (tiroteio, briga ou o que seja que cause danos).
-  * Armas pesadas (como MP5, M4, AK-47, Sniper e Country Rifle) precisam de uma interpretação para serem sacadas. Armas médias/pequenas (como Desert Eagle, Colt 45, Silenced Pistol, UZI e TEC-9) não precisam de um roleplay para serem sacadas, basta apenas scrollar a arma.
+### São Exemplos da quebra de regra de Powergame
+* Usar um /me indicando que bateu em determinado jogador e ele saiu voando;
+* Pular muros altos com armas longas em mão sem executar nenhuma ação;
+* Ser imobilizado, seja com taser ou beanbag, levantar e sair correndo;
+* Algemar ou amarrar seu jogador sem antes aguardar se houve reação;
+* Tentar bater/imobilizar um jogador usando sua força física, sem antes aguardar se houve reação;
+* Interpretar não estar com um item que o sistema acusa estar com você;
+* Carregar armamentos grandes (guardados) pela física do SAMP;
+* Forçar um roleplay de morte enquanto o sistema não alegar o mesmo (sem considerar finalizações propositais com soco/similar);
+* Dirigir com uma arma longa em mãos (considera-se arma longa qualquer arma que deve ter roleplay para ser scrollada). Para a polícia, o motorista deve transportar sua arma no Gunrack e a retirar no momento do uso. Para o criminoso, o armamento deve ser levado no porta malas ou entregue a um outro passageiro no carro. Roleplays de deixar o armamento entre a perna não serão aceitos, por limitação do SAMP, e o jogador poderá ser punido.
+* Você não pode recuperar sua vida mediante um combate (tiroteio, briga ou o que seja que cause danos).
+* Armas pesadas (como MP5, M4, AK-47, Sniper e Country Rifle) precisam de uma interpretação para serem sacadas. Armas médias/pequenas (como Desert Eagle, Colt 45, Silenced Pistol, UZI e TEC-9) não precisam de um roleplay para serem sacadas, basta apenas scrollar a arma.
 
-* **São Exemplos da quebra de regra de Non Fear**
-  * Combater ou "comprar briga" com grupo visivelmente maior que o seu;
-  * Invadir Turfs ou áreas de facções sem o devido prévio roleplay;
-  * Entrar em áreas de gangues sem o devido conhecimento técnico para tal;
-  * Ser capturado, dominado, e ainda tentar reagir enquanto tiverem armas apontados para você;
-  * Assaltar ou matar na mesma quadra de uma estação de polícia ou prédios federal;
-  * São Exemplos da quebra de regra de Quebra de Coerência:
-  * Interpretar ser um milionário e simplesmente sair para a rua para assaltar outros jogadores;
-  * Criar seu jogador como Negro, mas trocar de "skin" para um personagem branco;
-  * Oferecer-se, sem o devido roleplay, a vender armas para jogadores desconhecidos;
+### São Exemplos da quebra de regra de Non Fear
+* Combater ou "comprar briga" com grupo visivelmente maior que o seu;
+* Invadir Turfs ou áreas de facções sem o devido prévio roleplay;
+* Entrar em áreas de gangues sem o devido conhecimento técnico para tal;
+* Ser capturado, dominado, e ainda tentar reagir enquanto tiverem armas apontados para você;
+* Assaltar ou matar na mesma quadra de uma estação de polícia ou prédios federal;
+* São Exemplos da quebra de regra de Quebra de Coerência:
+* Interpretar ser um milionário e simplesmente sair para a rua para assaltar outros jogadores;
+* Criar seu jogador como Negro, mas trocar de "skin" para um personagem branco;
+* Oferecer-se, sem o devido roleplay, a vender armas para jogadores desconhecidos;
 
-* **São Exemplos da quebra de regra de Deathmatch**
-  * Matar um jogador por ter esbarrado em você na rua;
-  * Bater em um jogador e levar ele a ser morto/brutalmente ferido por um xingamento;
-  * Realizar um drive-by descuidado e acertar muitos jogadores que não tem haver com a cena; - Compreende-se como aceitável uma quantidade de jogadores devido a falta de mira ou afins;
-  * O uso de veículos para atropelar jogadores sem o devido roleplay;
+### São Exemplos da quebra de regra de Deathmatch
+* Matar um jogador por ter esbarrado em você na rua;
+* Bater em um jogador e levar ele a ser morto/brutalmente ferido por um xingamento;
+* Realizar um drive-by descuidado e acertar muitos jogadores que não tem haver com a cena; - Compreende-se como aceitável uma quantidade de jogadores devido a falta de mira ou afins;
+* O uso de veículos para atropelar jogadores sem o devido roleplay;
 
 
 ### 3. Roleplay's Sensíveis e Proibidos
-* Mesmo que o ambiente do servidor seja totalmente interpretável, existem alguns roleplays em que para regular a jogabilidade necessitam de restrições, e aqueles que em razão de sua natureza sensível devem ser proibidos. Muitas dessas regulações de dão ao motivo de que é necessário proteger novatos, proteger jogadores de abusos da física do samp, e proteger jogadores menores de idade e sensíveis de roleplays pesados.
+Mesmo que o ambiente do servidor seja totalmente interpretável, existem alguns roleplays em que para regular a jogabilidade necessitam de restrições, e aqueles que em razão de sua natureza sensível devem ser proibidos. Muitas dessas regulações de dão ao motivo de que é necessário proteger novatos, proteger jogadores de abusos da física do samp, e proteger jogadores menores de idade e sensíveis de roleplays pesados.
 
-* Já em razão na natureza sensível do roleplay, outros roleplays como (Tortura, Estupro, Assédio e outras dramatizações extremamente perturbadoras) carecem da autorização OOC de todos os envolvidos, principalmente a vítima e aqueles que por perto estejam no momento do roleplay.
+Já em razão na natureza sensível do roleplay, outros roleplays como (Tortura, Estupro, Assédio e outras dramatizações extremamente perturbadoras) carecem da autorização OOC de todos os envolvidos, principalmente a vítima e aqueles que por perto estejam no momento do roleplay.
 
 * **São Extremamente Proibidos, Mesmo que com Autorização, os Roleplay's**
   * Canibalismo;
