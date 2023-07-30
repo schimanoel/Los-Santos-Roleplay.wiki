@@ -57,17 +57,18 @@
 * Você **NÃO** pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. 
   * Exemplos:
     * João é banido do servidor. Ele cria outra UCP para se logar novamente.
-    * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta e loga.
+    * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta.
 
-`Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.`
+`Punição: Advertência até banimento temporário e remoção da assinatura.`
 
 ### 4. Venda de Bens do Los Santos Roleplay
-* Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. Exemplos:
-Vender modificações do GTA por dinheiro IC.
-Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
-Comprar donate e vender para outro player por dinheiro in-game.
+* Ninguém é autorizado a vender algo OOC por bens dentro do jogo (seja este bem em dinheiro, veículo, casa ou qualquer outro) e vice-versa. 
+  * Exemplos:
+    * Vender modificações do GTA por dinheiro IC.
+    * Explanar em outros sites que você está vendendo 1.000 de dinheiro no jogo por R$ 10,00 na vida real.
+    * Comprar donate e vender para outro player por dinheiro in-game.
 
-`Punição: Banimento temporário ou banimento permanente, dependendo da gravidade.`
+`Punição: Banimento temporário ou banimento permanente.`
 
 ### 5. Nomes Ilegais
 * É estritamente proibido o uso de nome de pessoas famosas no jogo, ou nomes que insinuem alguma brincadeira (como Cuca Beludo & outros).
@@ -90,42 +91,43 @@ Comprar donate e vender para outro player por dinheiro in-game.
 
 ### 2. Metagaming
 
-* As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum
-In character.
+* As informações obtidas pelos fóruns não podem ser usadas IC. Faz-se exeção ao fórum In character.
 
 `Punição: Banimento temporário ou permanente, no fórum e in-game, dependendo da gravidade.`
 
 
 ### 3. Não modere outros jogadores
-* Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador. Exemplos:
-Não poste aqui, você vai ser banido!
-Para de flamme no meu tópico, você vai ser advertido!
+* Ninguém na comunidade do Los Santos Roleplay pode regular outros jogadores, a não ser que você seja um moderador.
+  * Exemplos:
+    * Não poste aqui, você vai ser banido!
+    * Para de flamme no meu tópico, você vai ser advertido!
 
 `Punição: Advertência no fórum até banimento temporário, dependendo da gravidade.`
 
 ### 4. Tamanho da assinatura
 * A sua assinatura não pode passar de 250px de altura. Mantenha ela nestes padrões para evitar poluição visual no fórum do LS-RP.
 
-`Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.`
+`Punição: Advertência até banimento temporário e remoção da assinatura.`
 
 ***
 
 # Regras Discord
 
 ### 1. Cortesia Comum
-* Siga as regras do servidor, elas podem ser encontradas em #regras, na sessão de "informações". Sem assédio, intimidação ou trolling - isso inclui o racismo, discriminação, homofobia, discussões religiosas, a ponto de causar incômodo a terceiros e etc. Não floodar, spammar ou anunciar. Não se passar por outros jogadores (especialmente membros da equipe), alterando o apelido e/ou nickname. Nenhuma postagem de vídeos ou imagens grotescas. Nenhuma discussão ou divulgação de material protegido por direitos autorais, como jogos e filmes.
+* Siga as regras do servidor, elas podem ser encontradas. Sem assédio, intimidação ou trolling - isso inclui o racismo, discriminação, homofobia, discussões religiosas, a ponto de causar incômodo a terceiros e etc. Não floodar, spammar ou anunciar. Não se passar por outros jogadores (especialmente membros da equipe), alterando o apelido e/ou nickname. Nenhuma postagem de vídeos ou imagens grotescas. Nenhuma discussão ou divulgação de material protegido por direitos autorais, como jogos e filmes.
 
-`Punição: Banimento temporário ou permanente, dependendo da gravidade.`
+`Punição: Banimento temporário ou permanente.`
 
 ### 2. Metagaming
-* O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming. Exemplos:
-Alguém quer comprar o meu Squallo?
-Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
+* O discord é um bate-papo fora do personagem. Comentar sobre qualquer coisa In Character ou fazer perguntas que devem ser feitas em um contexto de IC resultará em punição administrativa tanto no Discord quanto no jogo para metagaming.
+  * Exemplos:
+    * Alguém quer comprar o meu Squallo?
+    * Pessoal, estou sendo preso, alguém pode vir IG e me salvar por favor?!
 
-`Punição: Banimento temporário ou permanente, no discord e in-game, dependendo da gravidade.`
+`Punição: Banimento temporário ou permanente, no discord e in-game.`
 
 ### 3. Uso indevido dos canais
-* É expressamente proibido a utilização errônea dos canais de chat do servidor. Cada canal tem sua funcionalidade, então respeite.
+* É expressamente proibido a utilização errônea dos canais de chat do servidor. Cada canal tem sua funcionalidade.
 
 `Punição: Aviso verbal na primeira vez. Caso haja reincidência, o usuário ficará impossibilitado de fazer uso do canal no qual desrespeitou a regra por 7 dias.`
 
@@ -174,15 +176,12 @@ Nosso objetivo é manter a comunidade em um local agradável e, para que possamo
   * **Membros Premium:** Casas / apartamentos serão removidos após 21 dias (3 semanas) de inatividade.
   * **Membros banidos:** Casas / apartamentos serão removidos após a proibição ser emitida.
 
-> Se a proibição for para evasão e for incorreta, a propriedade pode ser devolvida
-Fazer o login de vez em quando para evitar que sua propriedade seja vendida por um administrador é uma violação direta das regras e resultará em uma punição junto com remoção da propriedade. Nenhum reembolso é dado.
-Por favor, contate o Head of Properties diretamente através de um fórum PM se você quiser discutir sua situação e obter um período de inatividade prolongado temporário.
+> Se a proibição for para evasão e for incorreta, a propriedade pode ser devolvida.
+Fazer o login de vez em quando para evitar que sua propriedade seja vendida por um administrador é uma violação direta das regras e resultará em uma punição junto com remoção da propriedade. Nenhum reembolso é dado. Por favor, contate o Head of Properties diretamente através de um fórum PM se você quiser discutir sua situação e obter um período de inatividade prolongado temporário.
 
 ### 3. Abuso de Itens do Furniture
-* É contra as regras estender-se do interior original de uma propriedade para outros worlds/locais vazios usando furniture. Você deve ficar na forma original do interior e evitar estender-se para o exterior.
-Embora você possa ter quartos que seriam mais difíceis de localizar do que outros, ter salas secretas que só podem ser acessadas ao caminhar por objetos invisíveis, como paredes e estantes, é estritamente proibido.
-Quando alguém está na propriedade, deve ser interpretando se existe uma porta escondida e se seria ou não visível - portas escondidas são fáceis de detectar por causa das lacunas entre elas e as paredes.
-Abuso do /furniture para se estender fora da forma original do seu interior resultará em todos os seus móveis sendo removidos sem reembolso. Ofensas repetidas resultarão na venda da casa/apartamento. O mesmo se aplica a pessoas que abusam do roteiro de mobília para criar salas secretas que sejam inadequadas e irrealistas.
+* É contra as regras estender-se do interior original de uma propriedade para outros worlds/locais vazios usando furniture. Você deve ficar na forma original do interior e evitar estender-se para o exterior. Embora você possa ter quartos que seriam mais difíceis de localizar do que outros, ter salas secretas que só podem ser acessadas ao caminhar por objetos invisíveis, como paredes e estantes, é estritamente proibido.
+Quando alguém está na propriedade, deve ser interpretando se existe uma porta escondida e se seria ou não visível - portas escondidas são fáceis de detectar por causa das lacunas entre elas e as paredes. Abuso do /furniture para se estender fora da forma original do seu interior resultará em todos os seus móveis sendo removidos sem reembolso. Ofensas repetidas resultarão na venda da casa/apartamento. O mesmo se aplica a pessoas que abusam do roteiro de mobília para criar salas secretas que sejam inadequadas e irrealistas.
 
 ### 4. Proprietário de Complexo
 * Possuir um complexo no servidor dá a você a autoridade para gerenciar e essencialmente visualizar todos os apartamentos dentro de seu prédio. Às vezes, isso pode incluir até 25 apartamentos em alguns complexos específicos. Com isso, exigimos que você siga um conjunto de regras que se aplicam ao seu complexo e pessoa.
@@ -206,6 +205,7 @@ Devido a Isso, em Fevereiro de 2022 após a reabertura do LSRP, a Staff optou po
 * A administração do servidor tem a prerrogativa de gerir, orientar, punir e controlar as ações e roleplays o dos jogadores, promovendo assim um ambiente mais respeitoso, justo e saudável de Roleplay. As ações de um administrador em serviço são INVIOLÁVEIS , independente de quão justa é/será sua decisão.
 
 * Denúncias contra excessos devem ser averiguados através de uma denúncia, que você pode acessar as informações [contidas aqui.](https://forum.ls-rp.pt/viewtopic.php?f=40&t=44) Porém, até uma decisão favorável da Head Staff, a decisão do administrador deve ser respeitada, e não deve ser alvo de chacotas.
+
 * Nota-se que críticas serão sempre bem vindas, desde que adotadas em tom respeitoso e de maneira com que o roleplay não seja interrompido.
 Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser respeitada imediatamente, e criticada posteriormente se for o caso em seu discord ou discord público do servidor.
 
@@ -234,7 +234,8 @@ Uma vez solicitada pelo administrador e proferida uma decisão, ela deve ser res
   * Floodar o comando de comunicação out of character (/b) no calor do momento.
   * Os jogadores devem interpretar em nosso servidor 100% do tempo, podendo apenas esquivar-se do IC com autorização expressa de um membro da administração, o que isso significa? Todas as ações IC serão levadas IC caso não reste comprovada quebra de regras ou denúncias. Um jogador não é autorizado a decidir por conta própria o que será interpretado ou não, sendo a única exceção as regras de roleplays sensíveis, que podem ser pausadas caso entrem na categoria de **"Roleplay's Proibidos"**.
 
-* Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat. Por exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
+* Nos campos in character você deve falar a linguagem do nosso servidor, o português. Não use gírias no campo IC em qualquer das hipóteses possíveis (salvo em casos relacionados ao sotaque). Nos campos out of character (/b e etc) você tem a autorização de escrever da forma que assim desejar. Se você/seu personagem deseja falar em outra língua, utilize a língua na frente do chat.
+  * Exemplo: Yakimoro Namashira diz: [Japonês] Como vocês estão?
 
 * Em nosso servidor, interpretamos Los Santos, que fica no estado fictício de San Andreas (Los Angeles e Califória respectivamente). San Andreas tem economia, leis, constituição e estrutura própria, se assimilando na vida real mas com diferenças que podem ser ocasionadas tanto por inviabilidade de trazer aspectos para o roleplay, ou alterações que aconteceram devido a algum acontecimento IG. Todos os acontecimentos da história do servidor podem ser considerados para fins interpretativos e terem ações que inclusive não acontecem na Califórnia, e sim em outros Estados, desde que respeitados os devidos processos legais, como uma criação de lei, a criação de uma força tarefa, entre outros.
 
