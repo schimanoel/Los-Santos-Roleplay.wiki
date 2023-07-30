@@ -1,6 +1,6 @@
 <p align="center"><img src="https://cdn.discordapp.com/attachments/1067910316958171200/1135236161086967818/Sem_Titulo-3.png"></p>
 
-# Sumário Regras
+# Sumário
 
 ## Regras de Contas
 * [Senso Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-senso-comum)
@@ -48,15 +48,16 @@
 
 ### 2. Segurança da Conta
 
-* Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em TODAS as nossas plataformas.
-* Seu IP, sua conta e suas informações pessoais são de TOTAL RESPONSABILIDADE sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houve algo com a sua conta e algum jogador a invadiu, arque com as consequências.
+* Você, em hipótese alguma, pode conceder a senha de sua conta e/ou personagem para nenhum outro jogador. Você não pode compartilhar de uma mesma conta com outro familiar ou outro amigo próximo, isto é proibido em **TODAS** as nossas plataformas.
+* Seu IP, sua conta e suas informações pessoais são de **TOTAL RESPONSABILIDADE** sua. Caso algo ocorra e algum jogador invada a sua conta, será falha de sua parte. O nosso sistema de senhas e informações pessoais é totalmente seguro e a chance de invasão de nossa database é tecnicamente impossível. Se houver algo com a sua conta e algum jogador a invadiu, arque com as consequências.
 
-`Punição: Banimento temporário ou permanente, dependendo da gravidade.`
+`Punição: Banimento temporário ou permanente.`
 
 ### 3. Ban Evading
-* Você NÃO pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. Exemplos:
-João é banido do servidor. Ele cria outra UCP para se logar novamente.
-Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta e loga.
+* Você **NÃO** pode criar outros personagens ou outras contas em qualquer plataforma do servidor enquanto um de seus banimentos estiver ativo. 
+  * Exemplos:
+    * João é banido do servidor. Ele cria outra UCP para se logar novamente.
+    * Marcelo foi banido, mas ele julga o motivo injusto. Em vez de solicitar um ban appeal, ele cria outra conta e loga.
 
 `Punição: Advertência até banimento temporário e remoção da assinatura, dependendo da gravidade.`
 
