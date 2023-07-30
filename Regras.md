@@ -1,5 +1,7 @@
 <p align="center"><img src="https://cdn.discordapp.com/attachments/996580187770732585/1135292777710768298/hyhy.png"></p>
 
+***
+
 # Sumário
 
 ## Regras de Contas
