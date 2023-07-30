@@ -1,7 +1,7 @@
 <p align="center"><img src="https://cdn.discordapp.com/attachments/1067910316958171200/1135236161086967818/Sem_Titulo-3.png"></p>
 
 # Regras de Contas
-* [Senso Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras/senso-comum)
+* [Senso Comum](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras#1-senso-comum)
 
 ### 1. Senso Comum
 * Você não pode auxiliar jogadores no questionário inicial, lhes concebendo as perguntas de resposta, isto é uma ofensa grave. Tentar camuflar sua real identidade (utilizando VPS, proxy, contas falsas e outros métodos/programas) é proibido em todas as nossas plataformas.
