@@ -5,19 +5,16 @@
 ## Introdução
 Este guia foi criado para jogadores que não possuem nenhuma instrução em roleplay, ou para os que já possuem e desejam aprimorar suas habilidades interpretativas.
 
-* Afinal de contas, o que é roleplay?
-  * Role-playing game, também conhecido como RPG, é um tipo de jogo em que os jogadores assumem papéis de personagens e criam narrativas colaborativamente. O progresso de um jogo se dá de acordo com um sistema de regras predeterminado, dentro das quais os jogadores podem improvisar livremente.
- Dos tabuleiros para os computadores, o roleplay tem sido MUITO atraente para todos os tipos de jogadores. A diferença na plataforma San Andreas Multiplayer entre RPG e ROLEPLAY é enorme. Os servidores de RPG possuem pouquíssimas regras interpretativas; são mais servidores livres, em que qualquer um entra e joga, ou um servidor que qualquer pessoa escreve do jeito que quer. Servidores conhecidos de RPG até dispõe de chats OOC e IC mas não levam a sério esses contextos como devem ser levados.
+* **Afinal de contas, o que é roleplay?**
+  * Role-playing game, também conhecido como RPG, é um tipo de jogo em que os jogadores assumem papéis de personagens e criam narrativas colaborativamente. O progresso de um jogo se dá de acordo com um sistema de regras predeterminado, dentro das quais os jogadores podem improvisar livremente. Dos tabuleiros para os computadores, o roleplay tem sido MUITO atraente para todos os tipos de jogadores. A diferença na plataforma San Andreas Multiplayer entre RPG e ROLEPLAY é enorme. Os servidores de RPG possuem pouquíssimas regras interpretativas; são mais servidores livres, em que qualquer um entra e joga, ou um servidor que qualquer pessoa escreve do jeito que quer. Servidores conhecidos de RPG até dispõe de chats OOC e IC mas não levam a sério esses contextos como devem ser levados.
 
 * Aqui, você assume um personagem. Se eu tenho meus 18 anos, jogo SA-MP e quero criar um personagem, eu devo seguir a temática do servidor.
- Este nosso servidor tem como temática Los Santos — cidade do game GTA San Andreas — que possui como modelo interpretativo o país dos Estados Unidos. Por isso, a gente interpreta as máfias de lá, as gangues de lá, os motoclubes de lá, sem nada abrasileirado.
+Este nosso servidor tem como temática Los Santos — cidade do game GTA San Andreas — que possui como modelo interpretativo o país dos Estados Unidos. Por isso, a gente interpreta as máfias de lá, as gangues de lá, os motoclubes de lá, sem nada abrasileirado.
 
-* 1. Como eu faço pra criar meu personagem?
-
+* **1. Como eu faço pra criar meu personagem?**
   * Se você leu até aqui e entendeu TUDO, ótimo! Você ao menos sabe como é o roleplay. Para criar o seu personagem, você deve escolher um nome de acordo com a temática do servidor. Como a temática é Estados Unidos, nos anos atuais (2019 no caso desta postagem), você deve procurar um Nome_Sobrenome de acordo com os EUA. Use [este site](https://www.fakenamegenerator.com/advanced.php?t=country&n%5B%5D=us&c%5B%5D=us&gen=100&age-min=19&age-max=85) se quiser criar um personagem americano. Seu personagem pode ser americano, pode ter vindo de outro país, pode fazer o que você quiser que ele faça! O único requisito é você criar uma história.
 
   * 1.1. Como eu crio uma história?
-
     * Para criar uma história, você deve escrever:
     * De onde seu personagem veio;
     * Como e quem ele é;
@@ -26,41 +23,37 @@ Este guia foi criado para jogadores que não possuem nenhuma instrução em role
     * Você basicamente recita o passado dele. O futuro quem irá escrever é você em nosso servidor!
 
   * 2. Como eu jogo?
-
     * Agora, você precisa passar no User Control Panel (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
 
 ## Como jogar
 Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhecimento de tudo isto, você precisa seguir fixamente e atentamente às [Regras do Jogo](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras). Você precisa compreender cada uma delas, agora! Compreenda as nossas diretrizes e guia:
 
-* Diretriz 1: respeito e seriedade
+* **Diretriz 1:** respeito e seriedade
   * Você não pode entrar no servidor e desrespeitar nenhum admin. Isso é passível de banimento permanente, independente do nível administrativo que o administrador for
   * Você não pode sair do servidor no meio de um roleplay
   * Você tem de respeitar QUALQUER UM, porque xingamentos diretos á jogadores também são passíveis de banimento
   * Você não pode floodar nenhum chat
-* Diretriz 2: IN CHARACTER (IC) e OUT OF CHARACTER (OOC)
+* **Diretriz 2:** IN CHARACTER (IC) e OUT OF CHARACTER (OOC)
   * IC é quando você se comunica por chats e ações DENTRO do personagem. Se você é o Gabriel, e está interpretando o personagem Lawrence_Smith, você será o personagem Lawrence_Smith. Você deve escrever da maneira correta e ser ele. É como se fosse uma segunda vida ali.
 
 > OOC é quando você se comunica por chats e de maneira OOC. O fórum é uma ferramenta OOC, por exemplo.
 
-Exemplo de chat IC:
+* **Exemplo de chat IC:**
+  * Lawrence Smith diz: Olá, como você vai? Eu dormi mal ontem, fiquei com uma enxaqueca.
 
-* Lawrence Smith diz: Olá, como você vai? Eu dormi mal ontem, fiquei com uma enxaqueca.
-
-* Exemplo de chat OOC:
-
+* **Exemplo de chat OOC:**
   * /b o palmeiras nem tem mundial kaka
   * IC é quando você INTERPRETA A VIDA DO PERSONAGEM;
   * OOC é quando você está FORA DO PERSONAGEM;
 
-Diretriz 3: regras
-Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
+* **Diretriz 3:** Regras
+  * Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
 
-Metagaming
+## Metagaming
 
-Se lembra quando foi comentado sobre o fato de existirem duas realidades? O in character e o out of character? Você não pode misturar as duas. Você estará fazendo metagaming, que é uma infração gravíssima no nosso servidor.
+Acima foi comentado sobre o fato de existirem duas realidades? O in character e o out of character? Você não pode misturar as duas. Você estará fazendo metagaming, que é uma infração gravíssima no nosso servidor.
 
-Quer um exemplo?
-EXEMPLO 1 DE QUEBRA DE REGRA METAGAMING:
+* EXEMPLO 1 DE QUEBRA DE REGRA METAGAMING:
 
 John_Simmons lê o nome em cima da cabeça de Lawrence_Smith e o chama, mesmo sem conhecer no campo do personagem
 Você não conhece a pessoa. Na vida real não há uma barra de vida com o nome de alguém, você não pode sair chamando todos pelo nome, você precisa conhecer a pessoa pra chamar ela.
