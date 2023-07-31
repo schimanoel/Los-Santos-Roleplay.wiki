@@ -49,82 +49,73 @@ Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhec
   * IC é quando você INTERPRETA A VIDA DO PERSONAGEM;
   * OOC é quando você está FORA DO PERSONAGEM;
 
-* **Diretriz 3:** Regras
-  * Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
+### Diretriz 3: Regras
+* Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
 
 ## Metagaming
 
 Acima foi comentado sobre o fato de existirem duas realidades? O in character e o out of character? Você não pode misturar as duas. Você estará fazendo metagaming, que é uma infração gravíssima no nosso servidor.
 
-* EXEMPLO 1 DE QUEBRA DE REGRA METAGAMING:
+### 1.0 Exemplo de Quebra de Regra Metagaming
+* John_Simmons lê o nome em cima da cabeça de Lawrence_Smith e o chama, mesmo sem conhecer no campo do personagem você não conhece a pessoa. Na vida real não há uma barra de vida com o nome de alguém, você não pode sair chamando todos pelo nome, você precisa conhecer a pessoa pra chamar ela.
 
-John_Simmons lê o nome em cima da cabeça de Lawrence_Smith e o chama, mesmo sem conhecer no campo do personagem
-Você não conhece a pessoa. Na vida real não há uma barra de vida com o nome de alguém, você não pode sair chamando todos pelo nome, você precisa conhecer a pessoa pra chamar ela.
-EXEMPLO 2 DE QUEBRA DE REGRA METAGAMING:
+### 1.1 Exemplo de Quebra de Regra Metagaming
+* John_Simmons avisa Lawrence_Smith por PM para vir até o parque Glen, porque tem gente assaltando ele e precisa que alguém mate você não pode usar vias OOC e misturar com o IC. Neste caso, você estaria passando por toda linha interpretativa de nosso servidor.
 
-John_Simmons avisa Lawrence_Smith por PM para vir até o parque Glen, porque tem gente assaltando ele e precisa que alguém mate
-Você não pode usar vias OOC e misturar com o IC. Neste caso, você estaria passando por toda linha interpretativa de nosso servidor.
-EXEMPLO 3 DE QUEBRA DE REGRA METAGAMING:
+### 1.2 Exemplo de Quebra de Regra Metagaming
+* John_Simmons vê no fórum que Lawrence_Smith vende armas e, por isso, chega nele pedindo armas, talvez o mais ridículo de todos, é quando você sabe de uma informação obtida de formas OOC e usa ela em benefício seu IC.
 
-John_Simmons vê no fórum que Lawrence_Smith vende armas e, por isso, chega nele pedindo armas
-Talvez o mais ridículo de todos, é quando você sabe de uma informação obtida de formas OOC e usa ela em benefício seu IC.
+`Você não pode cometer metagaming nunca em nosso servidor.`
 
-Você NÃO pode cometer metagaming NUNCA em nosso servidor.
+## Powergaming
 
-Powergaming
+### Powergaming é quando você
 
-Powergaming é quando você:
-Faz ações impossíveis/fora da realidade do seu personagem;
-Cria algo que o servidor não dá suporte;
-Força um roleplay sobre alguém;
-O que é "fazer ações impossíveis/fora da realidade do meu personagem"?
-Quando você faz roleplay de algo que um ser humano não consegue fazer é um exemplo de powergaming, como quando você emite um "/me dá um soco na cara de fulano e ele morre", além de estar forçando um roleplay (que também é powergaming e será explicado abaixo) NINGUÉM morre com um soco. Ou "/me sai voando", porque ninguém voa. Isso é uma quebra de regra gravíssima e fora dos parâmetros interpretativos. Ponha limites no seu personagem.
+* Faz ações impossíveis/fora da realidade do seu personagem;
+* Cria algo que o servidor não dá suporte;
+* Força um roleplay sobre alguém;
+* O que é "fazer ações impossíveis/fora da realidade do meu personagem"?
+* Quando você faz roleplay de algo que um ser humano não consegue fazer é um exemplo de powergaming, como quando você emite um "/me dá um soco na cara de fulano e ele morre", além de estar forçando um roleplay (que também é powergaming e será explicado abaixo) **NINGUÉM** morre com um soco, ou "/me sai voando", porque ninguém voa. Isso é uma quebra de regra gravíssima e fora dos parâmetros interpretativos. Ponha limites no seu personagem.
 
-O que é "criar algo que o servidor não dá suporte"?
-É quando você força um script. Por exemplo: você não tem carteira de motorista porque você não foi fazer o teste, mas quando te abordam, você faz roleplay de ter. O sistema/servidor/gamemode diz que você NÃO TEM e mesmo assim você interpreta que você tem. Isso é powergaming, CRIAR ALGO QUE NÃO EXISTE PELO SISTEMA.
+### O que é "criar algo que o servidor não dá suporte"?
+É quando você força um script.
+* **Por exemplo:** Você não tem carteira de motorista porque você não foi fazer o teste, mas quando te abordam, você faz roleplay de ter. O sistema/servidor/gamemode diz que você NÃO TEM e mesmo assim você interpreta que você tem. Isso é powergaming, **CRIAR ALGO QUE NÃO EXISTE PELO SISTEMA.**
 
-O que é "forçar um roleplay sobre alguém"?
+### O que é "forçar um roleplay sobre alguém"?
 É quando você faz um roleplay sobre alguém e não dá chance de reação. Na própria ação você já emite o que irá acontecer por parte do outro personagem.
-FORÇANDO RP SOBRE ALGUÉM, PG INCORRETO:
 
-/me dá um soco na cara de John_Simmons e ele cai no chão, desmaiado.
-Você já deu a sentença do personagem sem deixar ele reagir por si próprio. Agora observe o exemplo correto:
-FORMA CORRETA:
+* **Exemplo:** 
+  * Forma Incorreta: /me dá um soco na cara de John_Simmons e ele cai no chão, desmaiado. Você já deu a sentença do personagem sem deixar ele reagir por si próprio. Agora observe o exemplo correto:
 
-/me dá um soco na cara de John_Simmons.
-Você não deu a sentença e, por isso, o jogador pode reagir da forma que ele desejar.
+  * Forma Correta:/me dá um soco na cara de John_Simmons. Você não deu a sentença e, por isso, o jogador pode reagir da forma que ele desejar.
 
-Player Kill, Revenge Kill e Character Kill
+## Player Kill, Revenge Kill e Character Kill
 
 Na sua estadia do servidor, se você manipular seu personagem e sua história de forma corretíssima, ele ainda correrá o risco de morrer. O fato de você morrer em um confronto (seja ele de qualquer natureza) é alta, até sendo um civil; morrer em um personagem é o que todos passam. Mas não ache que tudo acabou só porque você morreu! Existem diferentes modalidades de morte.
 
-O que é um Player Kill?
+### O que é um Player Kill?**
 Quando você morre. Simplesmente um jogador vai lá e mata você, ou você morre em algum confronto ou por algum outro motivo; você morre IC.
 
-Quando lhe é creditado um player kill, o seu personagem:
-Esquece tudo sobre o assassino (desde que se conheceram);
-Esquece da situação de sua morte
-Desta forma, o personagem pode trilhar sua história normalmente, como se não tivesse morrido. Há quem goste de interpretar que quase morreu e que foi parar no hospital, com amnésia, mas cá entre nós: isso é bem feio aos olhos de quem joga há tempos. Simplesmente ignore tudo quando receber um player kill.
+* Quando lhe é creditado um player kill, o seu personagem
+  * Esquece tudo sobre o assassino (desde que se conheceram);
+  * Esquece da situação de sua morte
+  * Desta forma, o personagem pode trilhar sua história normalmente, como se não tivesse morrido. Há quem goste de interpretar que quase morreu e que foi parar no hospital, com0 amnésia, mas cá entre nós: isso é bem feio aos olhos de quem joga há tempos. Simplesmente ignore tudo quando receber um player kill.
 
-O que é um Character Kill?
-É quando você cria MUITOS motivos pra alguém te matar; motivos suficientes para deixar o seu personagem morto para sempre (em prisão administrativa eterna, inabilitar o seu personagem).
+### O que é um Character Kill?
+É quando você cria **MUITOS** motivos pra alguém te matar; motivos suficientes para deixar o seu personagem morto para sempre (em prisão administrativa eterna, inabilitar o seu personagem).
 
-Quando lhe é creditado um character kill, o seu personagem:
-Esquece tudo sobre o assassino (desde que se conheceram);
-Esquece da situação de sua morte;
-Morre pra sempre, é preso e você nunca mais usa aquela conta/personagem, a não ser se possuir um namechange e crie outro personagem;
-Mas calma! Quando você é preso por "avaliação de ck", o seu character kill é postado no fórum. Quem te matou tem 3 horas da hora da prisão até 02:59:59 para postar o ck, se ele não postar em 3 horas, você é solto e mesmo se postar depois torna-se inválido.
+* Quando lhe é creditado um character kill, o seu personagem:
+  * Esquece tudo sobre o assassino (desde que se conheceram);
+  * Esquece da situação de sua morte;
+  * Morre pra sempre, é preso e você nunca mais usa aquela conta/personagem, a não ser se possuir um namechange e crie outro personagem; Mas calma! Quando você é preso por "avaliação de ck", o seu character kill é postado no fórum. Quem te matou tem 3 horas da hora da prisão até 02:59:59 para postar o ck, se ele não postar em 3 horas, você é solto e mesmo se postar depois torna-se inválido.
 
 Se ele postar no horário certo, você discute os motivos pelos quais você acha que não é um motivo suficientemente forte e, após isto, você aguarda avaliação administrativa.
 
-O que é um Revenge Kill?
-É UMA QUEBRA DE REGRA NAS MORTES! É quando você infringe as regras de Player Kill e NÃO ESQUECE NADA NO IC. Você vai lá e mata o cara que te matou, por exemplo, ou você se lembra dos acontecidos in character. Você será duramente punido se cometer revenge kill.
+### O que é um Revenge Kill?
+É uma quebra de regras nas mortes! É quando você infringe as regras de Player Kill e **NÃO ESQUECE NADA NO IC**. Você vai lá e mata o cara que te matou, por exemplo, ou você se lembra dos acontecidos in character. Você será duramente punido se cometer revenge kill.
 
-Deathmatch
-
+## Deathmatch
 Não necessita de muitas explicações, é óbvio. É quando você mata alguém SEM MOTIVO NENHUM IC, simplesmente por matar.
-
---
 
 Diretriz 4: conceitos e comandos:
 
