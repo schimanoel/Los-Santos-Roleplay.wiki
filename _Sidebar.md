@@ -1,1 +1,1 @@
-Criado por Schmidt
+Créditos Wiki Schmidt
