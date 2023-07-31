@@ -170,11 +170,9 @@ Para falar na área OOC, existe uma forma geral: o comando /b. Nele, você envia
 (( [ID] Nome Sobrenome: ... ))
 Nele, você poderá utilizar chats OOC; mas não é permitido ficar utilizando ele todo o tempo, você precisa ter cuidado, porque isso flooda o chat dos outros.
 
-Assim como no IC, existem outros comandos no OOC:
-/pm [id]: (( PM enviada para Nome Sobrenome (ID): ... ))
-TODO O TEXTO OOC SERÁ CERCADO DE "(( ))"
-
-[Fórum](https://forum.ls-rp.pt/viewtopic.php?f=19&t=70#fo)
+### Assim como no IC, existem outros comandos no OOC:
+  * /pm [id]: (( PM enviada para Nome Sobrenome (ID): ... ))
+  * TODO O TEXTO OOC SERÁ CERCADO DE "(( ))"
 
 O fórum é de extrema importância ao servidor, e a você. É importante ter uma conta no fórum, Para criar uma conta no fórum, clique em Registrar no topo da página, siga os passos, e você terá sua conta no fórum!
 
@@ -183,55 +181,53 @@ Tópicos importantes que todo jogador deve ler no fórum:
 Proposta do Los Santos Roleplay: [viewtopic.php?f=11&t=34](https://forum.ls-rp.pt/viewtopic.php?f=11&t=34)
 Descrição: O Los Santos Roleplay BR/PT é uma junção de ex-administradores e experiências da comunidade norte-americana e portuguesa.
 
-Regras: [viewforum.php?f=12](https://forum.ls-rp.pt/viewforum.php?f=12)
-Descrição: As regras nessa seção do fórum deixaram você informado sobre as atuais regras e livraram você de sofrer alguma punição por quebra de regra. Faça o bom uso dessa área.
+### Regras
+**Descrição:** As regras nessa seção do fórum deixaram você informado sobre as atuais regras e livraram você de sofrer alguma punição por quebra de regra. Faça o bom uso dessa área.
 
-Anúncios: [viewforum.php?f=16](https://forum.ls-rp.pt/viewforum.php?f=16)
-Descrição: Anúncios oficiais com relação ao servidor, é recomendável visitar essa área com frequência para manter-se informado.
+### Anúncios
+**Descrição:** Anúncios oficiais com relação ao servidor, é recomendável visitar essa área com frequência para manter-se informado.
 
-Suporte ao Jogador: [viewforum.php?f=18](https://forum.ls-rp.pt/viewforum.php?f=18)
-Descrição: Deseja aprender mais sobre tal específico roleplay? Aprimorar sua interpretação? Confira guias e tutoriais de diversos tipos feitos por jogadores e administradores nesta área.
+### Suporte ao Jogador
+**Descrição:** Deseja aprender mais sobre tal específico roleplay? Aprimorar sua interpretação? Confira guias e tutoriais de diversos tipos feitos por jogadores e administradores nesta área.
 
-Solicitações de Refundo: [viewforum.php?f=36](https://forum.ls-rp.pt/viewforum.php?f=36)
-Descrição: Você sofreu um bug do servidor? Saiu prejudicado de algum roleplay e sente a necessidade de ter seu item ressarcido? Poste seu tópico de refundo aqui. Você está na área correta.
+### Solicitações de Refundo
+**Descrição:** Você sofreu um bug do servidor? Saiu prejudicado de algum roleplay e sente a necessidade de ter seu item ressarcido? Poste seu tópico de refundo aqui. Você está na área correta.
 
-Reporte um Jogador: [viewforum.php?f=40](https://forum.ls-rp.pt/viewforum.php?f=40)
-Descrição: Percebeu algum jogador ou administrador cometendo alguma infração? Denuncie ele aqui!. Não esqueça de postar no formato correto.
+### Reporte um Jogador
+**Descrição:** Percebeu algum jogador ou administrador cometendo alguma infração? Denuncie ele aqui!. Não esqueça de postar no formato correto.
 
-Ban Appeals: [viewforum.php?f=43](https://forum.ls-rp.pt/viewforum.php?f=43)
-Descrição: Foi banido e quer voltar a jogar? Solicite uma revisão ao seu banimento nesta seção.
+### Ban Appeals
+**Descrição:** Foi banido e quer voltar a jogar? Solicite uma revisão ao seu banimento nesta seção.
 
-Bug Reports: [viewforum.php?f=50](https://forum.ls-rp.pt/viewforum.php?f=50)
-Descrição: Área onde os bugs que ocorrem no server são reportados e, consequentemente, corrigidos. É importante recordar que bugs de dinheiro e outros bugs que causem um descontrole na economia do server devem ser enviados na mensagem privada de um de nossos developers com o formato certo da área.
+### Bug Reports
+**Descrição** Área onde os bugs que ocorrem no server são reportados e, consequentemente, corrigidos. É importante recordar que bugs de dinheiro e outros bugs que causem um descontrole na economia do server devem ser enviados na mensagem privada de um de nossos developers com o formato certo da área.
 
-Nota:
+### Nota
 Algumas dicas para você ajudar os novatos, e não transformar a comunidade em discórdia.
 
-1. Paciência: Tenha paciência com o novo membro da comunidade, por mesmo que você conheça o roleplay, é difícil compreender tudo sobre ele, a frase mais simples para ajudar seria: "Imite a vida real", porém é algo complexo, por que interpretar um mafioso/traficante é difícil por que na vida real você não está fazendo isso, você está jogando GTA, ou seja, tenha paciência para poder ajuda-lo.
+* **1. Paciência:** Tenha paciência com o novo membro da comunidade, por mesmo que você conheça o roleplay, é difícil compreender tudo sobre ele, a frase mais simples para ajudar seria: "Imite a vida real", porém é algo complexo, por que interpretar um mafioso/traficante é difícil por que na vida real você não está fazendo isso, você está jogando GTA, ou seja, tenha paciência para poder ajuda-lo.
 Todos foram novatos um dia, e precisaram da ajuda de alguém, muitas vezes isso não aconteceu, mas isso pode desanimar muito um jogador, ou formar um jogador com certas ignorâncias.
 
-2. Respeito: Respeite o próximo, ninguém merece ser ofendido por fazer algo errado, não sabem muitas das regras ou sobre a interpretação do personagem.
+* **2. Respeito:** Respeite o próximo, ninguém merece ser ofendido por fazer algo errado, não sabem muitas das regras ou sobre a interpretação do personagem.
 
-3. Outros meios: Não ajude ele somente pelo SA-MP, ajude também pelo Discord, transforme-o em um amigo e não somente um novato.
+* **3. Outros meios:** Não ajude ele somente pelo SA-MP, ajude também pelo Discord, transforme-o em um amigo e não somente um novato.
 Indique-o o fórum, que faz parte da comunidade tanto como o servidor. Indique tutoriais no fórum, para ficar por dentro das novidades e das regras, existem diversos tipos de tutorias.
 
-4. Desenvolvimento: Acompanhe o desenvolvimento do jogador, faça um roleplay com ele para ele praticar o que aprendeu, convide-o para fazer um roleplay na mesma facção que você, mesmo começando em uma gangue ou máfia. Faça-o ter um roleplay fluido, seu personagem deve sempre soar natural, com simpatias e apatias, é importante ensiná-lo a desenvolver a personalidade e o caráter de seu personagem, para ter um contato mais forte com suas facções, evitando-o de ter um personagem completamente clichê ou contraditório.
-
-[Bem-vindo à Los Santos](https://forum.ls-rp.pt/viewtopic.php?f=19&t=70#fo)
+* 4. **Desenvolvimento:** Acompanhe o desenvolvimento do jogador, faça um roleplay com ele para ele praticar o que aprendeu, convide-o para fazer um roleplay na mesma facção que você, mesmo começando em uma gangue ou máfia. Faça-o ter um roleplay fluido, seu personagem deve sempre soar natural, com simpatias e apatias, é importante ensiná-lo a desenvolver a personalidade e o caráter de seu personagem, para ter um contato mais forte com suas facções, evitando-o de ter um personagem completamente clichê ou contraditório.
 
 Bem vindo à Los Santos! Você finalmente faz parte do servidor! Você ''nasce'' com algum dinheiro para ajudar no seu início na cidade. Você pode comprar um celular, que é de extrema importância, em alguma 24/7 espalhada pela cidade.
 
-1. Transporte:
+## 1. Transporte
 
 Tem várias formas de você se mover em Los Santos, veja algumas abaixo:
 
 Andando: Uma das mais simples formas de se mover na cidade, é andando. Não necessita de gasolina, dinheiro, ou um veículo. Um ponto fraco de andar, é que demora mais para chegar ao seu destino, obviamente.
 
-Táxi: Pegando um táxi, é a forma mais eficiente de se locomover pela cidade. Para chamar um táxi, simplesmente digite /ligar 1222. Ao chamar um táxi, você pode esperar por poucos minutos, que ele chegará a sua posição. Se um taxista responder a sua chamada, irá avisar no chat. Atenção, pegar um táxi para longas distâncias pode custar para você bastante dinheiro!
+* **Táxi:** Pegando um táxi, é a forma mais eficiente de se locomover pela cidade. Para chamar um táxi, simplesmente digite /ligar 1222. Ao chamar um táxi, você pode esperar por poucos minutos, que ele chegará a sua posição. Se um taxista responder a sua chamada, irá avisar no chat. Atenção, pegar um táxi para longas distâncias pode custar para você bastante dinheiro!
 
-Carro: Outra forma de se locomover pela cidade, é de carro. Você pode roubar um veículo, ou se você é uma pessoa ''legal'' pode comprar um disponível para você nas concessionárias. Comprar um carro, é muito caro e demorará um pouco para você juntar um dinheiro para comprar um. Os veículos são um meio de transporte rápido pela cidade. Lembre-se de respeitar as regras de trânsito! Você também pode comprar um carro, anunciando a compra, ou observando anúncios de venda no chat. Para anunciar, vá até o shopping de Market, suba as escadas rolantes, e utilize o comando /an. Comprar um carro usado, geralmente é mais barato do que um novo, comprado na concessionária.
+* **Carro:** Outra forma de se locomover pela cidade, é de carro. Você pode roubar um veículo, ou se você é uma pessoa ''legal'' pode comprar um disponível para você nas concessionárias. Comprar um carro, é muito caro e demorará um pouco para você juntar um dinheiro para comprar um. Os veículos são um meio de transporte rápido pela cidade. Lembre-se de respeitar as regras de trânsito! Você também pode comprar um carro, anunciando a compra, ou observando anúncios de venda no chat. Para anunciar, vá até o shopping de Market, suba as escadas rolantes, e utilize o comando /an. Comprar um carro usado, geralmente é mais barato do que um novo, comprado na concessionária.
 
-2. Propriedade
+### 2. Propriedade
 
 Agora, você está quase completando sua vida na cidade. Mas, o que isto quer dizer? Isto quer dizer, que você dará uma nova etapa: você terá sua casa!
 
@@ -239,7 +235,7 @@ Quando você inicia no servidor, você não tem dinheiro suficiente para COMPRAR
 
 Agora que você tem um emprego, casa e um veículo, sua vida está feita! Agora faça roleplays diferenciados e de seu gosto com a sua criatividade.
 
-3. Facções e organizações
+### 3. Facções e organizações
 
 O que são facções? Uma facção é um grupo de pessoas que fazem alguma coisa, como crime organizado (máfia), um departamento de polícia ou uma gangue. Entrando em uma facção no LSRP, não fará você somente conhecer novos jogadores, mas sim expandir seu conhecimento sobre roleplay e te ajudar a entender um pouco mais sobre tal área.
 
@@ -248,7 +244,8 @@ Certo, você decidiu conhecer novos jogadores e expandir seu roleplay. Provavelm
 Algumas consistem em enviar uma aplicação, outras o entrosamento. Geralmente as que pedem o enviamento de uma aplicação, são as organizações públicas do estado de San Andreas, vou deixar alguns links se for de interesse, para como se aplicar em cada organização:
 [Police Departament](https://forum.ls-rp.pt/viewforum.php?f=62)
 [Fire Departament](https://forum.ls-rp.pt/viewforum.php?f=188)
-4. Ganhando dinheiro fácil
+
+### 4. Ganhando dinheiro fácil
 
 Tenho notado que a maioria dos novatos sempre reclamam que é muito difícil ganhar dinheiro no servidor, e que isso afeta no seu roleplay.
 Não queime seu dinheiro! Não compre sempre o melhor primeiramente.
