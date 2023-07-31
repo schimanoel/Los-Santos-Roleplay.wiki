@@ -117,54 +117,55 @@ Se ele postar no horário certo, você discute os motivos pelos quais você acha
 ## Deathmatch
 Não necessita de muitas explicações, é óbvio. É quando você mata alguém SEM MOTIVO NENHUM IC, simplesmente por matar.
 
-Diretriz 4: conceitos e comandos:
+### Diretriz 4: conceitos e comandos
 
-Existem muitos comandos INTERPRETATIVOS e comandos de chats que necessitam ser reiterados aqui.
+Existem muitos comandos **INTERPRETATIVOS** e comandos de chats que necessitam ser reiterados aqui.
 
-Comandos de roleplay
+## Comandos de roleplay
 Os comandos de roleplay são comandos que mostram suas ações, é quando seu personagem faz alguma ação física ou descreve alguma coisa. Os comandos utilizados para tal são o /me e o /do.
 
-Como funciona esse "/me"?
+### Como funciona "/me"?
 O /me serve para FAZER AÇÕES FÍSICAS, como alcançar um objeto, se levantar de alguma coisa ou algo do tipo.
 
-Exemplo correto listado em verde e incorretos em vermelho:
-/me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
-/me está vestindo uma camiseta de cor rosa.
-/me está em um sedan novo da Honda.
-O que irá aparecer, será:
-* Nome Sobrenome pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
-Lembrando que a ortografia precisa ser totalmente correta; observe exemplos de ortografia incorretos em vermelho e correto em verde.
-/me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
-/me Pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
-/me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John
-Na correta, a pontuação e a construção está certa. Na segunda, começa com letra maiúscula, e isso é repulsivo no "/me". Na terceira, ele esquece o ponto final da frase. A PONTUAÇÃO PRECISA SER TOTALMENTE CORRETA.
+* Exemplo correto listado em verde e incorretos em vermelho:
+  * /me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
+  * /me está vestindo uma camiseta de cor rosa.
+  * /me está em um sedan novo da Honda.
+* O que irá aparecer, será:
+  * Nome Sobrenome pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
+  * Lembrando que a ortografia precisa ser totalmente correta; observe exemplos de ortografia incorretos em vermelho e correto em verde.
+  * /me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
+  * /me Pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John.
+  * /me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John
+Na correta, a pontuação e a construção está certa. Na segunda, começa com letra maiúscula, e isso é repulsivo no "/me". Na terceira, ele esquece o ponto final da frase. **A PONTUAÇÃO PRECISA SER TOTALMENTE CORRETA.**
 
-Como funciona esse "/do"?
+### Como funciona esse "/do"?
 O /do serve para DESCREVER objetos ao redor, roupas ou qualquer coisa que você queira descrever pra outro jogador através da interpretação.
 
-Exemplo correto listado em verde e incorretos em vermelho:
-/do No pescoço de John Simmons há uma gravata cor de rosa.
-/do John Simmons joga na cara de Lawrence um café quente.
-/do A pessoa reage?
-VOCÊ JAMAIS PODE FAZER PERGUNTAS NO /DO!!! O /do é somente para descrições. Há ortografia correta no /do.
+* Exemplo correto listado em verde e incorretos em vermelho:
+  * /do No pescoço de John Simmons há uma gravata cor de rosa.
+  * /do John Simmons joga na cara de Lawrence um café quente.
+  * /do A pessoa reage?
+**VOCÊ JAMAIS PODE FAZER PERGUNTAS NO /DO!** O /do é somente para descrições. Há ortografia correta no /do.
 
-No /do há a inversão do /me: o comando /me começa minúsculo e o /do começa maiúsculo, exemplos de ortografia correta:
-/do No pescoço de John Simmons há uma gravata cor de rosa.
-/do no pescoço de John Simmons há uma gravata cor de rosa.
-/do No pescoço de John Simmons há uma gravata cor de rosa
+* No /do há a inversão do /me: o comando /me começa minúsculo e o /do começa maiúsculo, exemplos de ortografia correta:
+  * /do No pescoço de John Simmons há uma gravata cor de rosa.
+  * /do no pescoço de John Simmons há uma gravata cor de rosa.
+  * /do No pescoço de John Simmons há uma gravata cor de rosa
 No primeiro está correto; no segundo, ele utiliza letra minúscula no começo do /do; no terceiro ele esquece do ponto final.
 
-Comunicação IC e OOC
+## Comunicação IC e OOC
 Existem alas no jogo em que você se comunica com as pessoas no campo IC e no campo OOC. Veja a seguir:
 
-Como se comunicar na ala IC?
+### Como se comunicar na ala IC?
 Para falar na área IC, basta você clicar "T" e digitar, irá aparecer o seguinte:
 Nome Sobrenome diz: ...
 Isso está no IC, existem outros comandos que estão disponíveis, também:
 /g(ritar): Nome Sobrenome grita: ...
 /s(ussurrar) [id]: Nome Sobrenome sussurra: ...
 /baixo: Nome sobrenome fala em tom baixo: ...
-Como se comunicar na ala OOC?
+
+### Como se comunicar na ala OOC?
 Para falar na área OOC, existe uma forma geral: o comando /b. Nele, você enviará uma mensagem OOC para todos perto de você. Aparecerá o seguinte:
 (( [ID] Nome Sobrenome: ... ))
 Nele, você poderá utilizar chats OOC; mas não é permitido ficar utilizando ele todo o tempo, você precisa ter cuidado, porque isso flooda o chat dos outros.
