@@ -16,16 +16,16 @@ Este nosso servidor tem como temática Los Santos — cidade do game GTA San And
 ### 1. Como eu faço pra criar meu personagem?
 Se você leu até aqui e entendeu **TUDO**, ótimo! Você ao menos sabe como é o roleplay. Para criar o seu personagem, você deve escolher um nome de acordo com a temática do servidor. Como a temática é Estados Unidos, nos anos atuais, você deve procurar um Nome e Sobrenome de acordo com os EUA. Seu personagem pode ser americano, pode ter vindo de outro país, pode fazer o que você quiser que ele faça! O único requisito é você criar uma história.
 
-* 1.1. Como eu crio uma história?
-  * Para criar uma história, você deve escrever:
-  * De onde seu personagem veio;
-  * Como e quem ele é;
-  * Quais são as características pessoais dele;
-  * Quais são as vontades dele, como ele é e como ele andará em Los Santos
-  * Você basicamente recita o passado dele.
+### 1.1. Como eu crio uma história?
+* Para criar uma história, você deve escrever:
+* De onde seu personagem veio;
+* Como e quem ele é;
+* Quais são as características pessoais dele;
+* Quais são as vontades dele, como ele é e como ele andará em Los Santos
+* Você basicamente recita o passado dele.
 
 ### 2. Como eu jogo?
-  * Agora, você precisa passar no **User Control Panel** (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
+Agora, você precisa passar no **User Control Panel** (UCP), que da tradução do inglês fica Painel de Controle do Usuário. Lá, você criará uma conta com seu nome (por exemplo, Anderson87) e irá criar seu personagem dentro desta conta (por exemplo, Lawrence_Smith). Lá, você responderá breves perguntas e será avaliado pela administração. O link do UCP é clicando aqui.
 
 ## Como jogar
 Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhecimento de tudo isto, você precisa seguir fixamente e atentamente às [Regras do Jogo](https://github.com/schimanoel/Los-Santos-Roleplay/wiki/Regras). Você precisa compreender cada uma delas, agora! Compreenda as nossas diretrizes e guia:
@@ -37,7 +37,7 @@ Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhec
 * Você não pode floodar nenhum chat
 
 ### Diretriz 2: In Character (IC) e Out Of Character (OOC)
-* IC é quando você se comunica por chats e ações **DENTRO** do personagem. Se você é o Gabriel, e está interpretando o personagem Lawrence_Smith, você será o personagem Lawrence_Smith. Você deve escrever da maneira correta e ser ele. É como se fosse uma segunda vida ali.
+IC é quando você se comunica por chats e ações **DENTRO** do personagem. Se você é o Gabriel, e está interpretando o personagem Lawrence_Smith, você será o personagem Lawrence_Smith. Você deve escrever da maneira correta e ser ele. É como se fosse uma segunda vida ali.
 
 > OOC é quando você se comunica por chats e de maneira OOC. O fórum é uma ferramenta OOC, por exemplo.
 
@@ -50,22 +50,20 @@ Para jogar, você precisa do passo 1, 1.1 e 1.2 do trecho anterior. Tendo conhec
   * OOC é quando você está FORA DO PERSONAGEM;
 
 ### Diretriz 3: Regras
-* Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
+Existem inúmeras regras que tornam nosso servidor mais realista e jogável para a plataforma interpretativa:
 
 ## Metagaming
 
 Acima foi comentado sobre o fato de existirem duas realidades? O in character e o out of character? Você não pode misturar as duas. Você estará fazendo metagaming, que é uma infração gravíssima no nosso servidor.
 
 ### 1.0 Exemplo de Quebra de Regra Metagaming
-* John_Simmons lê o nome em cima da cabeça de Lawrence_Smith e o chama, mesmo sem conhecer no campo do personagem você não conhece a pessoa. Na vida real não há uma barra de vida com o nome de alguém, você não pode sair chamando todos pelo nome, você precisa conhecer a pessoa pra chamar ela.
+John_Simmons lê o nome em cima da cabeça de Lawrence_Smith e o chama, mesmo sem conhecer no campo do personagem você não conhece a pessoa. Na vida real não há uma barra de vida com o nome de alguém, você não pode sair chamando todos pelo nome, você precisa conhecer a pessoa pra chamar ela.
 
 ### 1.1 Exemplo de Quebra de Regra Metagaming
-* John_Simmons avisa Lawrence_Smith por PM para vir até o parque Glen, porque tem gente assaltando ele e precisa que alguém mate você não pode usar vias OOC e misturar com o IC. Neste caso, você estaria passando por toda linha interpretativa de nosso servidor.
+John_Simmons avisa Lawrence_Smith por PM para vir até o parque Glen, porque tem gente assaltando ele e precisa que alguém mate você não pode usar vias OOC e misturar com o IC. Neste caso, você estaria passando por toda linha interpretativa de nosso servidor.
 
 ### 1.2 Exemplo de Quebra de Regra Metagaming
-* John_Simmons vê no fórum que Lawrence_Smith vende armas e, por isso, chega nele pedindo armas, talvez o mais ridículo de todos, é quando você sabe de uma informação obtida de formas OOC e usa ela em benefício seu IC.
-
-`Você não pode cometer metagaming nunca em nosso servidor.`
+John_Simmons vê no fórum que Lawrence_Smith vende armas e, por isso, chega nele pedindo armas, talvez o mais ridículo de todos, é quando você sabe de uma informação obtida de formas OOC e usa ela em benefício seu IC.
 
 ## Powergaming
 
@@ -118,13 +116,12 @@ Se ele postar no horário certo, você discute os motivos pelos quais você acha
 Não necessita de muitas explicações, é óbvio. É quando você mata alguém SEM MOTIVO NENHUM IC, simplesmente por matar.
 
 ### Diretriz 4: conceitos e comandos
-
 Existem muitos comandos **INTERPRETATIVOS** e comandos de chats que necessitam ser reiterados aqui.
 
-## Comandos de roleplay
+#### Comandos de roleplay
 Os comandos de roleplay são comandos que mostram suas ações, é quando seu personagem faz alguma ação física ou descreve alguma coisa. Os comandos utilizados para tal são o /me e o /do.
 
-### Como funciona "/me"?
+#### Como funciona "/me"?
 O /me serve para FAZER AÇÕES FÍSICAS, como alcançar um objeto, se levantar de alguma coisa ou algo do tipo.
 
 * Exemplo correto listado em verde e incorretos em vermelho:
@@ -139,7 +136,7 @@ O /me serve para FAZER AÇÕES FÍSICAS, como alcançar um objeto, se levantar d
   * /me pega o copo de cima da mesa e joga o conteúdo sobre o rosto de John
 Na correta, a pontuação e a construção está certa. Na segunda, começa com letra maiúscula, e isso é repulsivo no "/me". Na terceira, ele esquece o ponto final da frase. **A PONTUAÇÃO PRECISA SER TOTALMENTE CORRETA.**
 
-### Como funciona esse "/do"?
+#### Como funciona esse "/do"?
 O /do serve para DESCREVER objetos ao redor, roupas ou qualquer coisa que você queira descrever pra outro jogador através da interpretação.
 
 * Exemplo correto listado em verde e incorretos em vermelho:
@@ -154,10 +151,10 @@ O /do serve para DESCREVER objetos ao redor, roupas ou qualquer coisa que você 
   * /do No pescoço de John Simmons há uma gravata cor de rosa
 No primeiro está correto; no segundo, ele utiliza letra minúscula no começo do /do; no terceiro ele esquece do ponto final.
 
-## Comunicação IC e OOC
+#### Comunicação IC e OOC
 Existem alas no jogo em que você se comunica com as pessoas no campo IC e no campo OOC. Veja a seguir:
 
-### Como se comunicar na ala IC?
+#### Como se comunicar na ala IC?
 Para falar na área IC, basta você clicar "T" e digitar, irá aparecer o seguinte:
 Nome Sobrenome diz: ...
 Isso está no IC, existem outros comandos que estão disponíveis, também:
@@ -165,12 +162,12 @@ Isso está no IC, existem outros comandos que estão disponíveis, também:
 /s(ussurrar) [id]: Nome Sobrenome sussurra: ...
 /baixo: Nome sobrenome fala em tom baixo: ...
 
-### Como se comunicar na ala OOC?
+#### Como se comunicar na ala OOC?
 Para falar na área OOC, existe uma forma geral: o comando /b. Nele, você enviará uma mensagem OOC para todos perto de você. Aparecerá o seguinte:
 (( [ID] Nome Sobrenome: ... ))
 Nele, você poderá utilizar chats OOC; mas não é permitido ficar utilizando ele todo o tempo, você precisa ter cuidado, porque isso flooda o chat dos outros.
 
-### Assim como no IC, existem outros comandos no OOC:
+#### Assim como no IC, existem outros comandos no OOC:
   * /pm [id]: (( PM enviada para Nome Sobrenome (ID): ... ))
   * TODO O TEXTO OOC SERÁ CERCADO DE "(( ))"
 
@@ -180,9 +177,6 @@ Tópicos importantes que todo jogador deve ler no fórum:
 
 Proposta do Los Santos Roleplay: [viewtopic.php?f=11&t=34](https://forum.ls-rp.pt/viewtopic.php?f=11&t=34)
 Descrição: O Los Santos Roleplay BR/PT é uma junção de ex-administradores e experiências da comunidade norte-americana e portuguesa.
-
-### Regras
-**Descrição:** As regras nessa seção do fórum deixaram você informado sobre as atuais regras e livraram você de sofrer alguma punição por quebra de regra. Faça o bom uso dessa área.
 
 ### Anúncios
 **Descrição:** Anúncios oficiais com relação ao servidor, é recomendável visitar essa área com frequência para manter-se informado.
