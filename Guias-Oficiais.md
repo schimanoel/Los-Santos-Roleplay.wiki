@@ -235,9 +235,7 @@ O que são facções? Uma facção é um grupo de pessoas que fazem alguma coisa
 
 Certo, você decidiu conhecer novos jogadores e expandir seu roleplay. Provavelmente você quer se juntar em uma máfia, uma gangue de rua ou algum outro tipo de organização, mas como fazer isso? É simples, tudo o que você deve fazer é ir aqui e procurar uma organização de seu interesse. Quando você escolher uma, siga as instruções específicas para se entrosar à ela.
 
-Algumas consistem em enviar uma aplicação, outras o entrosamento. Geralmente as que pedem o enviamento de uma aplicação, são as organizações públicas do estado de San Andreas, vou deixar alguns links se for de interesse, para como se aplicar em cada organização:
-[Police Departament](https://forum.ls-rp.pt/viewforum.php?f=62)
-[Fire Departament](https://forum.ls-rp.pt/viewforum.php?f=188)
+Algumas consistem em enviar uma aplicação, outras o entrosamento. Geralmente as que pedem o envio de uma aplicação, são as organizações públicas do estado de San Andreas.
 
 ### 4. Ganhando dinheiro fácil
 
